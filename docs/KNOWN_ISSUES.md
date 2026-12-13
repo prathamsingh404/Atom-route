@@ -1,6 +1,6 @@
 # Known issues and failure evidence
 
-* Long diagonal routes can pass near occupied storage sites. On the original
+* Long diagonal routes can pass near occupied interaction or storage sites. On the original
   layout the return from i000 to s050 failed on repeated pairs, and star CZ
   site selection failed at gates 244 and 352. A different buffer layout is
   available for comparison. It cannot certify the original schedule.

@@ -10,7 +10,7 @@ opportunities. Paper metadata and experiment implications are in [the log](RESEA
 |---|---|---|---|---|
 |[ZAC](https://github.com/UCLA-VAST/ZAC) BSD-3|circuits, zoned arrays|reuse between entangling stages, placement and AOD scheduling|? / ? / ?|fidelity proxy, ZAIR, example configs|
 |[Atomique](https://hanlab.mit.edu/projects/atomique) ?|gates, multiple arrays|frequency cut, load balancing and parallel router|? / ? / ?|depth and two-qubit counts, paper benchmarks|
-|[Enola](https://github.com/UCLA-VAST/Enola) ?|interaction graphs, DPQA|edge coloring for commuting pairs, annealing, independent move sets|? / near-optimal stages / ?|simulator and instruction generator|
+|[Enola](https://github.com/UCLA-VAST/Enola) BSD-3|interaction graphs, DPQA|edge coloring for commuting pairs, annealing, independent move sets|? / near-optimal stages / ?|simulator and instruction generator|
 |DasAtom ?|circuits, mobile arrays|executable partitions, shuttle between embeddings|? / ? / ?|QFT modeled fidelity, paper|
 |OLSQ-DPQA ?|graphs, overlapping arrays|joint SMT layout and stage decisions|? / depth / ?|stage and gate counts, paper|
 |[ZAP](https://github.com/BAQIS-Quantum/neutral-atom-compilation) MIT|circuits, zones|greedy placement, staged AOD routing with conflict controls|? / ? / ?|configuration JSON and runtime experiments, layered hooks fall back|
