@@ -131,6 +131,8 @@ def reproduce(root: Path, mode: str = "all", out: Path | None = None) -> dict:
     ):
         raise ValueError("input or frontend drift")
     if mode == "recompile":
+        if cfg["method"] not in ("baseline", "heuristic", "exact"):
+            raise ValueError("use replay for a repaired or optimized schedule")
         if out is None:
             raise ValueError("select new output directory")
         return compile_run(path, h, out, **{**cfg, "options": Options(**cfg["options"])}, cost=cost)

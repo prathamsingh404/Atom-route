@@ -1,6 +1,7 @@
 """Predeclared comparisons. Preserve every attempt, including missing solutions."""
 
 import gzip
+import sys
 from pathlib import Path
 from time import perf_counter
 
@@ -105,7 +106,7 @@ def benchmark(root: Path, suite: str = "development", include_external: bool = F
                 error=f"{type(err).__name__}: {err}",
             )
         row["total_s"] = perf_counter() - start
-        print(len(rows), study, name, n, method, row["status"], flush=True)
+        print(len(rows), study, name, n, method, row["status"], flush=True, file=sys.stderr)
         return schedule if row["status"] == "VALID" else None
 
     if suite in ("followup", "cached"):

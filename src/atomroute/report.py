@@ -57,7 +57,7 @@ PLAYER = r"""
 const $=id=>document.getElementById(id), {h,s,issues}=data, bar=$('time');
 const ctx=document.querySelector('canvas').getContext('2d'), ops=s.ops.slice().sort((a,b)=>a.start-b.start);
 const times=[...new Set([0,...ops.flatMap(o=>[o.start,o.start+o.duration])])].sort((a,b)=>a-b);
-const end=times.at(-1); bar.max=end;
+const end=times.at(-1); bar.max=end;bar.value=0;
 const points=Object.values(h.traps).map(t=>t.xy);
 const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);
 const X=Math.min(...xs),Y=Math.min(...ys);
