@@ -20,3 +20,7 @@ typed ingestion. Remaining debt includes SDK trajectory semantics.
 ## 1 · Typed ingestion
 
 Hardware, frontend, core, examples and tests implement §13–20 using Qiskit level 0. Reviewed Bell native sequence, CZ 6 joins predecessors 2 and 5, measurement 10 can otherwise overlap the final rotations. Four tests passed including QASM 3, custom gate, unsupported constructs and Operator equivalence. No physical schedule until phase 2. Independent per-instruction translation avoids hidden routing. Conservative integer travel rounds up by less than one ns. Complete for the stated static subset. Next, bind physical state to hashes.
+
+## 2 · Physical IR and replay
+
+Implemented physical.py, replay.py and test_replay. Five tests passed. Manually inspected hand trace 0–5 ns, atom 0 in flight then at i000, atom 1 held. Simultaneous starts reserve before release, so direct swaps cannot sneak through. Negative source and duplicate occupancy failed as expected. Sweep alone makes no validity claim. Complete for discrete replay, proceed to geometry.
