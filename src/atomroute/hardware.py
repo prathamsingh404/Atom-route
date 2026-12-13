@@ -42,7 +42,7 @@ class Hardware(Record):
     distance: Literal["nm"]
     time: Literal["ns"]
     coordinates: Literal["cartesian"] = "cartesian"
-    model: Literal["discrete", "geometric"]
+    model: Literal["discrete", "geometric", "lane"]
     zones: dict[str, Zone]
     traps: dict[str, Trap]
     edges: tuple[Edge, ...]
@@ -86,6 +86,8 @@ class Hardware(Record):
                 raise ValueError("invalid controls")
             if self.d2(*key) > (e.duration * self.speed) ** 2:
                 raise ValueError("edge exceeds speed")
+            if self.model == "lane" and sum(r.startswith("lane:") for r in e.controls) != 1:
+                raise ValueError("lane primitive needs exactly one lane")
             seen.add(key)
         return self
 

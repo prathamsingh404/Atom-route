@@ -67,7 +67,14 @@ def _controls(h: Hardware, active: tuple, held: dict, edges: dict) -> dict:
                 users[r].append(o)
     for r, ops in users.items():
         if len(ops) > h.capacity[r]:
-            raise Violation("RESOURCE_OVERLAP", ops, h.capacity[r], len(ops), r, "split")
+            raise Violation(
+                "LANE_CAPACITY_EXCEEDED" if r.startswith("lane:") else "RESOURCE_OVERLAP",
+                ops,
+                h.capacity[r],
+                len(ops),
+                r,
+                "split",
+            )
     for o in users.get("cz", []):
         if users.get("move"):
             raise Violation("ILLUMINATION_DURING_MOVE", [o, *users["move"]], repair="delay")

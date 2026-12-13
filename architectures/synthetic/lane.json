@@ -1,0 +1,245 @@
+{
+  "capacity": {
+    "barrier": 2,
+    "bus": 2,
+    "cz": 1,
+    "lane:main": 1,
+    "measure": 2,
+    "move": 2,
+    "rx": 2,
+    "rz": 2
+  },
+  "clearance": 100,
+  "coordinates": "cartesian",
+  "description": "Synthetic clock and geometry, no device calibration",
+  "distance": "nm",
+  "durations": {
+    "barrier": 1,
+    "cz": 4,
+    "measure": 3,
+    "rx": 2,
+    "rz": 1
+  },
+  "edges": [
+    {
+      "controls": [
+        "lane:main",
+        "bus"
+      ],
+      "dst": "b0",
+      "duration": 3,
+      "enabled": true,
+      "src": "s000"
+    },
+    {
+      "controls": [
+        "lane:main",
+        "bus"
+      ],
+      "dst": "s000",
+      "duration": 3,
+      "enabled": true,
+      "src": "b0"
+    },
+    {
+      "controls": [
+        "lane:main",
+        "bus"
+      ],
+      "dst": "b0",
+      "duration": 4,
+      "enabled": true,
+      "src": "s001"
+    },
+    {
+      "controls": [
+        "lane:main",
+        "bus"
+      ],
+      "dst": "s001",
+      "duration": 4,
+      "enabled": true,
+      "src": "b0"
+    },
+    {
+      "controls": [
+        "lane:main",
+        "bus"
+      ],
+      "dst": "b0",
+      "duration": 3,
+      "enabled": true,
+      "src": "i000"
+    },
+    {
+      "controls": [
+        "lane:main",
+        "bus"
+      ],
+      "dst": "i000",
+      "duration": 3,
+      "enabled": true,
+      "src": "b0"
+    },
+    {
+      "controls": [
+        "lane:main",
+        "bus"
+      ],
+      "dst": "b1",
+      "duration": 4,
+      "enabled": true,
+      "src": "s000"
+    },
+    {
+      "controls": [
+        "lane:main",
+        "bus"
+      ],
+      "dst": "s000",
+      "duration": 4,
+      "enabled": true,
+      "src": "b1"
+    },
+    {
+      "controls": [
+        "lane:main",
+        "bus"
+      ],
+      "dst": "b1",
+      "duration": 3,
+      "enabled": true,
+      "src": "s001"
+    },
+    {
+      "controls": [
+        "lane:main",
+        "bus"
+      ],
+      "dst": "s001",
+      "duration": 3,
+      "enabled": true,
+      "src": "b1"
+    },
+    {
+      "controls": [
+        "lane:main",
+        "bus"
+      ],
+      "dst": "b1",
+      "duration": 3,
+      "enabled": true,
+      "src": "i001"
+    },
+    {
+      "controls": [
+        "lane:main",
+        "bus"
+      ],
+      "dst": "i001",
+      "duration": 3,
+      "enabled": true,
+      "src": "b1"
+    }
+  ],
+  "illumination": "local",
+  "interaction": 4500,
+  "measurement": "consume-and-hold",
+  "model": "lane",
+  "name": "lanes-2-True",
+  "provenance": "synthetic",
+  "schema_version": 1,
+  "spectator": 5000,
+  "speed": 2000,
+  "time": "ns",
+  "traps": {
+    "b0": {
+      "available": true,
+      "gates": null,
+      "kind": "buffer",
+      "xy": [
+        0,
+        5000
+      ],
+      "zone": "via"
+    },
+    "b1": {
+      "available": true,
+      "gates": null,
+      "kind": "buffer",
+      "xy": [
+        4000,
+        5000
+      ],
+      "zone": "via"
+    },
+    "i000": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        0,
+        10000
+      ],
+      "zone": "work"
+    },
+    "i001": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        4000,
+        10000
+      ],
+      "zone": "work"
+    },
+    "s000": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        0,
+        0
+      ],
+      "zone": "store"
+    },
+    "s001": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        4000,
+        0
+      ],
+      "zone": "store"
+    }
+  },
+  "zones": {
+    "store": {
+      "capacity": 2,
+      "gates": [
+        "rx",
+        "rz",
+        "measure"
+      ],
+      "kind": "storage",
+      "move": true
+    },
+    "via": {
+      "capacity": 2,
+      "gates": [],
+      "kind": "buffer",
+      "move": true
+    },
+    "work": {
+      "capacity": 2,
+      "gates": [
+        "rx",
+        "rz",
+        "cz"
+      ],
+      "kind": "interaction",
+      "move": true
+    }
+  }
+}

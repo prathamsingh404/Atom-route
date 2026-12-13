@@ -40,3 +40,7 @@ Placement, parallel and heuristic modules use SciPy assignment and DAG ready set
 ## 6 · CP-SAT and independent enumeration
 
 exact.py, exhaustive.py, test_exact and test_exhaustive. Initial full run 14 passed, Bell cross-check failed. Reproduced FEASIBLE 46 with bound 7 at ten seconds versus exhaustive 42. Added redundant weighted arc sum equality for propagation. Reran pytest tests/test_exhaustive.py -q -s. OPTIMAL 42 bound 42 in 0.197 solver seconds. Inspected CZ move starts 0,5,14,19 with gate at 10. Both searches agree on 24, infeasible at 23, and 26 with buffer. Zero budget UNKNOWN. Serial flow compresses idle-free time, not a bound on parallel schedules. Complete for restricted model. Next, lane constraints.
+
+## 7 · Lanes and direct portability
+
+profiles.py, hardware, validation and fixtures. Read Bloqade ArchSpec v2 and validation source paths at e139c7a. Our addressed edges are narrower than its buses and bytecode. Sixteen tests passed. Inspected eight 3 ns legs through b0 and b1, CZ at 12, finish 28. Independent lanes accept a pair that a shared lane rejects. Direct geometric motion fails on missing lane edge. Complete synthetic subset, no SDK interchange claim. Proceed to synchronous AOD.
