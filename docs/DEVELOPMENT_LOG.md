@@ -48,3 +48,7 @@ profiles.py, hardware, validation and fixtures. Read Bloqade ArchSpec v2 and val
 ## 8 · Coupled-beam subset
 
 aod.py, compiler, hardware, validation, test_aod and regenerated hash bindings. Seventeen tests passed. Verified paired load 0, shared-row translation 2–7, unload 7, CZ 9, finish 22. Linear beam differences attain extrema at endpoints. Shared-axis, spacing/order and missing transfer mutations fail. Only occupied mobile intersections in synchronous blocks, exact alignment by construction. Complete for this restricted model. General AOD control remains outside scope. Proceed to repair.
+
+## 9 · Diagnostic repair
+
+repair.py and tests. Twenty tests passed. Bell crossing at 11 ns failed eight proposals including delay because a later source was inconsistent. Exchanging destinations succeeded, moves to i000 and i001 at 8, unchanged span. Missing gate remained unresolved. Restored AOD transfer and split a mover conflict. All selected proposals get complete replay. This is bounded first-fault repair with suffix retiming, no exact repair. Proceed to metrics.
