@@ -172,6 +172,7 @@ def execute(a) -> dict:
             parallel=not a.serial,
             grouping=not a.serial,
             critical=not a.serial,
+            fixed_order=a.serial,
             cost=not a.serial,
         )
 

@@ -25,6 +25,7 @@ class Options(Record):
     lookahead: NonNegativeInt = 2
     critical: bool = True
     cost: bool = True
+    fixed_order: bool = False
     selection: Literal["greedy", "matching", "exact"] = "greedy"
 
 
@@ -76,6 +77,8 @@ def heuristic(
         p.check()
 
         def priority(i):
+            if options.fixed_order:
+                return (i,)
             g = c.gates[i]
             access = 0
             if options.cost and g.kind == "cz":

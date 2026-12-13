@@ -151,6 +151,17 @@ def semantics(
 ) -> str:
     """Compare scheduled operations in time order. Structural checks cover bits."""
     require(h, c, s)
+    measured = sorted(
+        (original.find_bit(i.qubits[0]).index, original.find_bit(i.clbits[0]).index)
+        for i in original.data
+        if i.operation.name == "measure"
+    )
+    if (
+        original.num_qubits != c.n
+        or original.num_clbits != c.bits
+        or measured != sorted((g.qubits[0], g.bits[0]) for g in c.gates if g.kind == "measure")
+    ):
+        return "MISMATCH"
     if c.n > limit:
         return "STRUCTURAL"
     inv = {a: q for q, a in enumerate(s.mapping)}

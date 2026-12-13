@@ -97,7 +97,11 @@ def compile_run(
                     save(out / "metrics.json", data["metrics"])
                     (out / "layout.svg").write_bytes(drawing(h, s).encode())
                     (out / "timeline.svg").write_bytes(timeline(s).encode())
-            (out / "report.html").write_bytes(report_html(h, s, data).encode())
+            (out / "report.html").write_bytes(
+                report_html(
+                    h, s, dict(**data, dependencies={str(g.id): g.pred for g in c.gates})
+                ).encode()
+            )
     except (ValueError, TimeoutError, KeyError) as exc:
         data.update(status="TIMEOUT" if isinstance(exc, TimeoutError) else "FAILED", error=str(exc))
     data["total_s"] = perf_counter() - start

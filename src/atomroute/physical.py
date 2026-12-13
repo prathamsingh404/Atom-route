@@ -83,7 +83,7 @@ class Violation(Exception):
             interval=interval
             or (max((o.start for o in ops), default=0), min((o.end for o in ops), default=0)),
             resource=resource,
-            expected=str(expected or code),
+            expected=str(code if expected == "" else expected),
             observed=str(observed),
             repair=repair,
         )

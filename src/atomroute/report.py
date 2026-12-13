@@ -44,6 +44,7 @@ strong{{color:{"#106b59" if safe else "#a12e21"}}} summary{{cursor:pointer}}
 <select aria-label="Speed" id="speed"><option value=".25">¼×</option><option selected value="1">1×</option><option value="4">4×</option></select></nav>
 <p id="active"></p><pre>{escape(json.dumps(issues, indent=2)) if issues else "Interpolation for inspection only. Clearance is checked analytically."}</pre></section>
 <section><h2>Timeline · ns</h2>{chart}<p>Teal movement · navy rotation · rust CZ · purple readout · ochre transfer</p></section>
+<details><summary>Operations, resources and logical dependencies</summary><pre>{escape(json.dumps([dict(id=o.id, interval_ns=[o.start, o.end], atoms=o.atoms, resource=o.kind, controls=next((e.controls for e in h.edges if (e.src, e.dst) == (o.src, o.dst)), ()), gate=o.gate, predecessors=result.get("dependencies", {}).get(str(o.gate), [])) for o in sorted(s.ops, key=lambda op: op.start)], indent=2))}</pre></details>
 <details><summary>Initial placement and used paths</summary>{static}</details>
 <details open><summary>Execution data and verification</summary><pre>{details}</pre></details>
 <p>Run <code>atomroute reproduce RUN_DIRECTORY</code> on a saved compilation. All estimates are model-specific.</p>
@@ -62,13 +63,22 @@ const points=Object.values(h.traps).map(t=>t.xy);
 const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);
 const X=Math.min(...xs),Y=Math.min(...ys);
 const scale=Math.min(780/Math.max(1,Math.max(...xs)-X),245/Math.max(1,Math.max(...ys)-Y));
-function xy(k){const p=h.traps[k]?.xy||[X,Y];return [90+(p[0]-X)*scale,295-(p[1]-Y)*scale]}
+function xy(k){const p=h.traps[k]?.xy||[X,Y];return [480+(p[0]-(X+Math.max(...xs))/2)*scale,175-(p[1]-(Y+Math.max(...ys))/2)*scale]}
 function line(a,b,c,w=1){ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b);ctx.strokeStyle=c;ctx.lineWidth=w;ctx.stroke()}
 function dot([x,y],r,c){ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=c;ctx.fill()}
 function draw(){
  const t=+bar.value; $('stamp').textContent=t.toFixed(2)+' ns';
  ctx.clearRect(0,0,960,350);ctx.font='14px system-ui';ctx.textAlign='center';
  const pos=s.initial.map(xy),active=ops.filter(o=>o.start<=t&&o.start+o.duration>t);
+ if(points.length<=12){
+   for(const [id,zone] of Object.entries(h.zones)){
+     const loc=Object.keys(h.traps).filter(k=>h.traps[k].zone===id).map(xy);
+     if(!loc.length)continue;
+     const y=loc[0][1];
+     ctx.fillStyle='#edf4f6';ctx.fillRect(12,y-34,936,72);
+     ctx.fillStyle='#2d5664';ctx.textAlign='left';ctx.fillText(zone.kind.toUpperCase(),30,y+4);ctx.textAlign='center'
+   }
+ }
  for(const e of h.edges)if(e.enabled)line(xy(e.src),xy(e.dst),'#e3eaec');
  for(const k of Object.keys(h.traps)){const p=xy(k);dot(p,6,'#91a9bb');ctx.fillStyle='#354652';ctx.fillText(k,p[0],p[1]+33)}
  for(const o of ops)if(o.kind==='move'){
