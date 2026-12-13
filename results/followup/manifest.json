@@ -1,0 +1,57 @@
+{
+  "attempts": 13,
+  "cost": {
+    "coherence_ns": 100000,
+    "cz": 0.99,
+    "local": 0.999,
+    "loss_per_um": 0.0001,
+    "measure": 0.98,
+    "spectator_per_ns": 0.0002,
+    "transfer": 0.999
+  },
+  "environment": {
+    "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "packages": {
+      "atomroute": "0.1.0",
+      "mqt.core": "3.11.0",
+      "mqt.qmap": "3.11.0",
+      "networkx": "3.6.1",
+      "numpy": "2.4.6",
+      "ortools": "9.15.6755",
+      "pydantic": "2.14.4",
+      "qiskit": "2.6.3",
+      "qiskit-qasm3-import": "0.6.0",
+      "scipy": "1.17.1"
+    },
+    "platform": "Windows-10-10.0.29716-SP0",
+    "python": "3.11.16 (main, Aug 25 2026, 13:59:19) [MSC v.1944 64 bit (AMD64)]",
+    "revision": "b7066888638dc934a84b24c63b18a089d9a644db",
+    "threads": 16,
+    "tracked_changes": true
+  },
+  "external": false,
+  "files": {
+    "objects/005e5e1b5a78514b7a714304cadc2d367e44feba45290b19bcbb2d611d0a8ee9.qasm": "005e5e1b5a78514b7a714304cadc2d367e44feba45290b19bcbb2d611d0a8ee9",
+    "objects/0561015bb52fa2849c46843b2c4dd3cc9b8cbad0723c004c616ab2750e54ab8f.json.gz": "55cc3e63347851da39c70a6a715664c290f014722b0519eb38b3b6e1f917b3a6",
+    "objects/05cec559cba9d07678d98d32f58c1ccff5a0fed7d32a9e88d3a61c4438ef7b96.json.gz": "6bfe7dd6178fbbb8337bbb16f7b5c37861ff056172e323e5373225ba7c230737",
+    "objects/08dce668df01227c482c63a87057483d2df9b312de0fde91ee003820b994efe7.json.gz": "bd9aa8945dd1dd4b1fc6d30e5a3baf8e6c2ecbf627560b5a716f7cfb7dd71a11",
+    "objects/33e0816345f7a0cfc1f4b6246ba3cab7205da03c6db9c3a15666e4d1295047fe.json.gz": "d74b4349cc1d3a0449ccdd3ba106ab8a8ab942916d6166d7b64ac4aa6322829f",
+    "objects/490c875d88add3ee5019480b63a40ff951ab646785ce4bdc26b63c96aeebe9db.json.gz": "d083a345940680a6eab58050c1b061f1b12a67bed0526e39653efcaf178269ba",
+    "objects/5d0b4accafc61332dfc89c74abe8738dc8db1694463e9d5d761169c53a05cf54.json.gz": "17407ea485baedc17abefd5469f0776a1b06892628ea5a19919aeb3705b9c917",
+    "objects/645dbebf48dcdec0dab5a83d0e082a6e5293641c521459332248c6b563d5aaef.qasm": "645dbebf48dcdec0dab5a83d0e082a6e5293641c521459332248c6b563d5aaef",
+    "objects/7ea7caae3b179c2fe27c0850255744a4a9215314653f321c62f2d7636e98422a.json.gz": "2a6430ac6830a2a7ba69afc630c886897774ca6574ce67993fdfe1a11c2f5005",
+    "objects/8f4559b96c9094c633df867b26fe1abc43db0abffd868ba5d6f364e0010bbac3.qasm": "8f4559b96c9094c633df867b26fe1abc43db0abffd868ba5d6f364e0010bbac3",
+    "objects/984b456590585da75b7a76d58b133b9a03d74c981ffa41b991acf1546b820e9f.json.gz": "0379c9af5a864c68b70aef635807e7d5eb37d28a40a7e23305462f54bc5175f6",
+    "objects/9ac0da24df32a5df5430ead4fe78e7b30b330fed86daea209b31a61cc0b30f35.json.gz": "605114e7be87b25405c4bd42ff3aaf3ed9404b0be353c899007aa1be9aa108ce",
+    "objects/a1c1c21a783651442bc7d742f0172e3b5303438225a1f55528e779a1f8f7a7c5.qasm": "a1c1c21a783651442bc7d742f0172e3b5303438225a1f55528e779a1f8f7a7c5",
+    "objects/adc65bac6c2cfac0cfce924434b2bf3163ec4943d7d24aaf95bbf1537530c434.json.gz": "277ece230f37f8e5d9e5fc4803cecc2fb90b9278310c80f61ddf94779e347915",
+    "objects/b9bf46a90aa76d1a8709c7eba1fcf6319af38f745db2884dc17b06699ed39151.json.gz": "57ac5d92e57c6810ccd2ba91a6201df3122396f2bcabfd65082c51df668931fa",
+    "objects/d2eab68bd1e2dc3a2e722bbd9a4e8492766d05e00ce054598798749c8e6da73d.qasm": "d2eab68bd1e2dc3a2e722bbd9a4e8492766d05e00ce054598798749c8e6da73d",
+    "objects/db92c7044cea072d4f55a2c81e8570c829c81a336a44cdd654b49e5fc18e9698.json.gz": "4e00413a748875ef58ed96a9ecdda31a6d8abaff2fb1d2c619c44a4c1578304f",
+    "rows.json": "f9bc7a251c1348994ec62ff2922a9fe07da016ac294109d6724677058737a23c"
+  },
+  "limitations": "Synthetic models. Unsigned SHA-256 inventory. External results have separate scope.",
+  "run": "followup",
+  "schema_version": 1,
+  "suite": "followup"
+}
