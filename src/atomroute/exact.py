@@ -168,7 +168,10 @@ def solve(
         outgoing_vars = [x for x, _, _ in outs[node]]
         model.add(sum(outgoing_vars) - sum(ins[node]) == int(node == start) - int(node == goal))
         model.add(sum(outgoing_vars) <= 1)
-    model.minimize(times[goal])
+    # The same path length expressed directly in arc variables strengthens the LP.
+    cost = sum(x * op.duration for rows in outs.values() for x, _, op in rows)
+    model.add(times[goal] == cost)
+    model.minimize(cost)
     solver = cp_model.CpSolver()
     solver.parameters.num_search_workers = 1
     solver.parameters.random_seed = seed

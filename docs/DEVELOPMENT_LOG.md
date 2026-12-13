@@ -36,3 +36,7 @@ Compiler, routing, metrics, SVG and scripts/bell.py. Ten tests passed. Ran pytho
 ## 5 · Heuristic scheduling
 
 Placement, parallel and heuristic modules use SciPy assignment and DAG ready sets. Thirteen tests passed. On two movers, manually checked Bell 27 versus 42 ns and GHZ 46 versus 76. A disjoint measurement overlaps rotations on the other wire. Reservations test the stationary tail as well as concurrent legs. Reuse is restricted to ready CZ participants. Selection on already disjoint ready sets is often redundant. Assignment does not certify a joint path, replay remains mandatory. Complete for this heuristic. Proceed to restricted serial references.
+
+## 6 · CP-SAT and independent enumeration
+
+exact.py, exhaustive.py, test_exact and test_exhaustive. Initial full run 14 passed, Bell cross-check failed. Reproduced FEASIBLE 46 with bound 7 at ten seconds versus exhaustive 42. Added redundant weighted arc sum equality for propagation. Reran pytest tests/test_exhaustive.py -q -s. OPTIMAL 42 bound 42 in 0.197 solver seconds. Inspected CZ move starts 0,5,14,19 with gate at 10. Both searches agree on 24, infeasible at 23, and 26 with buffer. Zero budget UNKNOWN. Serial flow compresses idle-free time, not a bound on parallel schedules. Complete for restricted model. Next, lane constraints.
