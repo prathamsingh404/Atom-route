@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the software version and the result manifest used in your study."
+title: "AtomRoute: Constraint-Verified Compilation, Atom Shuttling and Hardware-Aware Optimization for Neutral-Atom Quantum Computers"
+type: software
+authors:
+  - name: AtomRoute contributors
+version: 0.1.0
+license: MIT
+repository-code: https://github.com/prathamsingh404/Atom-route
