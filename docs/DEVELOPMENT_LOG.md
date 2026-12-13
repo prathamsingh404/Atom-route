@@ -1,0 +1,18 @@
+# Engineering reviews
+
+Each numbered entry follows §65. Source references include the research log and
+matrix. Commands use the local Python 3.11 environment. Unless stated otherwise
+the review command is python -m pytest -q with staged diff and schedule inspection.
+Blanket claims of hardware validity or global optimality are out of scope.
+
+## 0 · Research and environment
+
+Goal and implementation — inspect empty origin, preserve contract, choose
+synthetic discrete movement and check the toolchain. Changed AGENTS, master,
+roadmap, research matrix and model notes. Used git ls-remote, git clone, py -0p,
+uv venv --python 3.11, uv pip install and qiskit.qasm2.loads on a two-wire CX.
+The circuit printed correctly. QMAP's installed stub exposes zoned compilation.
+No physical trace yet. Inspected the planned Bell order, rotations then two
+serial moves then CZ then returns. No calibration or performance assumptions
+follow. The matrix rules out a novelty claim. Complete for setup. Proceed to
+typed ingestion. Remaining debt includes SDK trajectory semantics.
