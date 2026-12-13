@@ -111,6 +111,6 @@ if __name__ == "__main__":
         panel.spines[["top", "right", "left"]].set_visible(False)
     ax[0].set_yticks([i + 0.17 for i in range(len(groups))], list(groups))
     ax[0].invert_yaxis()
-    ax[0].legend(frameon=False, loc="lower right")
+    ax[0].legend(frameon=False, loc="lower right", bbox_to_anchor=(0.92, 0))
     fig.tight_layout()
     fig.savefig("results/families.png", dpi=150)

@@ -11,7 +11,18 @@ class Record(BaseModel):
 
     @classmethod
     def read(cls, path: str | Path) -> Self:
-        return cls.model_validate_json(Path(path).read_bytes())
+        raw = Path(path).read_bytes()
+
+        def distinct(pairs):
+            result = {}
+            for key, value in pairs:
+                if key in result:
+                    raise ValueError(f"duplicate JSON key {key}")
+                result[key] = value
+            return result
+
+        json.loads(raw, object_pairs_hook=distinct)
+        return cls.model_validate_json(raw)
 
     def digest(self) -> str:
         return sha(canonical(self.model_dump(mode="json")).encode())

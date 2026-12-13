@@ -124,7 +124,10 @@ def repair(
     score = float("inf")
 
     def distance(candidate):
-        return sum(sqrt(h.d2(o.src, o.dst)) for o in candidate.ops if o.kind == "move")
+        moves = [o for o in candidate.ops if o.kind == "move"]
+        if any(o.src not in h.traps or o.dst not in h.traps for o in moves):
+            return None
+        return sum(sqrt(h.d2(o.src, o.dst)) for o in moves)
 
     issue = before.issues[0]
     for kind, trial in _proposals(h, s, issue, window):
@@ -151,5 +154,6 @@ def repair(
     )
     if best:
         result["added_ns"] = best.span - s.span
-        result["added_um"] = (distance(best) - distance(s)) / 1000
+        original = distance(s)
+        result["added_um"] = None if original is None else (distance(best) - original) / 1000
     return best, result

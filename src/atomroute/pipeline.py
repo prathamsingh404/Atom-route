@@ -70,7 +70,10 @@ def compile_run(
             save(out / "solver.json", info)
         else:
             raise ValueError("unknown method")
-        data["planning_s"] = perf_counter() - t
+        if candidate is None:
+            data["planning_s"] = perf_counter() - t
+        else:
+            data["controller_s"] = (analysis or {}).get("runtime_s")
         if s is None:
             data["status"] = data["solver"]["status"]
         else:
