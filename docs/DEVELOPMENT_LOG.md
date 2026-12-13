@@ -56,3 +56,7 @@ repair.py and tests. Twenty tests passed. Bell crossing at 11 ns failed eight pr
 ## 10 · Scoring and optimization
 
 metrics, optimize, Bell metrics and tests. Twenty-one tests passed. Inspected gate, transfer, survival, idle and spectator factors on Bell. Idle 38 atom-ns, movement 20 atom-ns, four moves. Null log cost represents zero success. Search compares valid candidates with identical hashes and cost model. Bounded configuration search, no global claim. Complete for synthetic scoring. Proceed to external compilation.
+
+## 11 · External compilation
+
+Inspected QMAP 3.11.0 guide and bindings, ran python -m pytest tests/test_qmap.py and actual agnostic compile. One integration test passed. Manually checked CZ atom0/atom1 in NAViz, 12 legs, 8 load/store participants and one stage. Imported endpoints, mobile state and CZ multiset are partial checks only. Native time defaults differ from guide parameters. Upstream MIT license retained. Complete for selected adapter. No confirmed reusable NAKO artifact found in abstract or targeted search. Proceed with matched workloads and no NAKO target claims.
