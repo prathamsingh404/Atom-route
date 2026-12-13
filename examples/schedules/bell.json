@@ -1,0 +1,267 @@
+{
+  "architecture": "bdacd4b8315edab5cf94864d9911d889c86123b27c86c2f463faf061a597f1fd",
+  "circuit": "1198fd0fa4afbce65683d6a4a58ad867a38df7b619c7707f70beb2ee28519769",
+  "config": {},
+  "cost_version": 1,
+  "initial": [
+    "s000",
+    "s001"
+  ],
+  "mapping": [
+    0,
+    1
+  ],
+  "method": "baseline",
+  "ops": [
+    {
+      "atoms": [
+        0
+      ],
+      "bits": [],
+      "dst": null,
+      "duration": 1,
+      "gate": 0,
+      "id": "g0",
+      "kind": "rz",
+      "params": [
+        -1.5707963267948966
+      ],
+      "src": null,
+      "start": 0
+    },
+    {
+      "atoms": [
+        0
+      ],
+      "bits": [],
+      "dst": null,
+      "duration": 2,
+      "gate": 1,
+      "id": "g1",
+      "kind": "rx",
+      "params": [
+        -1.5707963267948966
+      ],
+      "src": null,
+      "start": 1
+    },
+    {
+      "atoms": [
+        0
+      ],
+      "bits": [],
+      "dst": null,
+      "duration": 1,
+      "gate": 2,
+      "id": "g2",
+      "kind": "rz",
+      "params": [
+        -1.5707963267948966
+      ],
+      "src": null,
+      "start": 3
+    },
+    {
+      "atoms": [
+        1
+      ],
+      "bits": [],
+      "dst": null,
+      "duration": 1,
+      "gate": 3,
+      "id": "g3",
+      "kind": "rz",
+      "params": [
+        -1.5707963267948966
+      ],
+      "src": null,
+      "start": 4
+    },
+    {
+      "atoms": [
+        1
+      ],
+      "bits": [],
+      "dst": null,
+      "duration": 2,
+      "gate": 4,
+      "id": "g4",
+      "kind": "rx",
+      "params": [
+        -1.5707963267948966
+      ],
+      "src": null,
+      "start": 5
+    },
+    {
+      "atoms": [
+        1
+      ],
+      "bits": [],
+      "dst": null,
+      "duration": 1,
+      "gate": 5,
+      "id": "g5",
+      "kind": "rz",
+      "params": [
+        -1.5707963267948966
+      ],
+      "src": null,
+      "start": 7
+    },
+    {
+      "atoms": [
+        0
+      ],
+      "bits": [],
+      "dst": "i000",
+      "duration": 5,
+      "gate": null,
+      "id": "m6",
+      "kind": "move",
+      "params": [],
+      "src": "s000",
+      "start": 8
+    },
+    {
+      "atoms": [
+        1
+      ],
+      "bits": [],
+      "dst": "i001",
+      "duration": 5,
+      "gate": null,
+      "id": "m7",
+      "kind": "move",
+      "params": [],
+      "src": "s001",
+      "start": 13
+    },
+    {
+      "atoms": [
+        0,
+        1
+      ],
+      "bits": [],
+      "dst": null,
+      "duration": 4,
+      "gate": 6,
+      "id": "g6",
+      "kind": "cz",
+      "params": [],
+      "src": null,
+      "start": 18
+    },
+    {
+      "atoms": [
+        0
+      ],
+      "bits": [],
+      "dst": "s000",
+      "duration": 5,
+      "gate": null,
+      "id": "m9",
+      "kind": "move",
+      "params": [],
+      "src": "i000",
+      "start": 22
+    },
+    {
+      "atoms": [
+        1
+      ],
+      "bits": [],
+      "dst": "s001",
+      "duration": 5,
+      "gate": null,
+      "id": "m10",
+      "kind": "move",
+      "params": [],
+      "src": "i001",
+      "start": 27
+    },
+    {
+      "atoms": [
+        1
+      ],
+      "bits": [],
+      "dst": null,
+      "duration": 1,
+      "gate": 7,
+      "id": "g7",
+      "kind": "rz",
+      "params": [
+        -1.5707963267948966
+      ],
+      "src": null,
+      "start": 32
+    },
+    {
+      "atoms": [
+        1
+      ],
+      "bits": [],
+      "dst": null,
+      "duration": 2,
+      "gate": 8,
+      "id": "g8",
+      "kind": "rx",
+      "params": [
+        -1.5707963267948966
+      ],
+      "src": null,
+      "start": 33
+    },
+    {
+      "atoms": [
+        1
+      ],
+      "bits": [],
+      "dst": null,
+      "duration": 1,
+      "gate": 9,
+      "id": "g9",
+      "kind": "rz",
+      "params": [
+        -1.5707963267948966
+      ],
+      "src": null,
+      "start": 35
+    },
+    {
+      "atoms": [
+        0
+      ],
+      "bits": [
+        0
+      ],
+      "dst": null,
+      "duration": 3,
+      "gate": 10,
+      "id": "g10",
+      "kind": "measure",
+      "params": [],
+      "src": null,
+      "start": 36
+    },
+    {
+      "atoms": [
+        1
+      ],
+      "bits": [
+        1
+      ],
+      "dst": null,
+      "duration": 3,
+      "gate": 11,
+      "id": "g11",
+      "kind": "measure",
+      "params": [],
+      "src": null,
+      "start": 39
+    }
+  ],
+  "producer": "atomroute-0.1",
+  "schema_version": 1,
+  "seed": 0
+}
