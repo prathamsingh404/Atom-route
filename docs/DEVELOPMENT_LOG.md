@@ -28,3 +28,7 @@ Implemented physical.py, replay.py and test_replay. Five tests passed. Manually 
 ## 3 · Independent acceptance
 
 Geometry, validation and direct fixtures. Nine tests passed. Exact minimum for the diagonal mutation is zero at 4 ns. Inspected hand replay with move resource released at 5. Checked identity and mapped operands against input, no planner imports. Endpoints are inclusive for distance, half-open for capacity. Gate coverage and active CZ exclusion are hard constraints. Complete for discrete profiles. Diagnostic reports stop at first fault to avoid cascading state errors. Proceed to serial routing.
+
+## 4 · Bell vertical slice
+
+Compiler, routing, metrics, SVG and scripts/bell.py. Ten tests passed. Ran python scripts/bell.py. Inspected 16 instructions. CZ 18–22 ns after serial arrival, returns by 32, final bit 1 at 42. Four moves, 40 µm. Qiskit numerical agreement after terminal mapping. Omitted CZ first breaks dependency in Bell and coverage in isolated CZ. Wrong operand order violates exact IR even though CZ is symmetric. Other mutations triggered occupied destination and interior collision. No optimization timing claim. Dijkstra has no completeness guarantee across assignments. Proceed to ready sets.

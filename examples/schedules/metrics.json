@@ -1,0 +1,7 @@
+{
+  "distance_um": 40.0,
+  "gate_count": 12,
+  "makespan_ns": 42,
+  "moves": 4,
+  "semantics": "NUMERICAL"
+}
