@@ -32,3 +32,7 @@ Geometry, validation and direct fixtures. Nine tests passed. Exact minimum for t
 ## 4 · Bell vertical slice
 
 Compiler, routing, metrics, SVG and scripts/bell.py. Ten tests passed. Ran python scripts/bell.py. Inspected 16 instructions. CZ 18–22 ns after serial arrival, returns by 32, final bit 1 at 42. Four moves, 40 µm. Qiskit numerical agreement after terminal mapping. Omitted CZ first breaks dependency in Bell and coverage in isolated CZ. Wrong operand order violates exact IR even though CZ is symmetric. Other mutations triggered occupied destination and interior collision. No optimization timing claim. Dijkstra has no completeness guarantee across assignments. Proceed to ready sets.
+
+## 5 · Heuristic scheduling
+
+Placement, parallel and heuristic modules use SciPy assignment and DAG ready sets. Thirteen tests passed. On two movers, manually checked Bell 27 versus 42 ns and GHZ 46 versus 76. A disjoint measurement overlaps rotations on the other wire. Reservations test the stationary tail as well as concurrent legs. Reuse is restricted to ready CZ participants. Selection on already disjoint ready sets is often redundant. Assignment does not certify a joint path, replay remains mandatory. Complete for this heuristic. Proceed to restricted serial references.
