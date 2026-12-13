@@ -1,0 +1,27 @@
+{
+  "events": [],
+  "issues": [
+    {
+      "atoms": [
+        0,
+        1
+      ],
+      "code": "MIN_SEPARATION_VIOLATION",
+      "expected": ">= 100 nm",
+      "interval": [
+        8,
+        14
+      ],
+      "observed": "0 nm at 11 ns, ((0, 0), (4000, 10000), 8, 6), ((4000, 0), (0, 10000), 8, 6)",
+      "operations": [
+        "m6",
+        "m7"
+      ],
+      "repair": "split",
+      "resource": null,
+      "severity": "error"
+    }
+  ],
+  "profile": "discrete",
+  "status": "INVALID"
+}

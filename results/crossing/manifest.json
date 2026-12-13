@@ -1,0 +1,30 @@
+{
+  "environment": {
+    "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "packages": {
+      "atomroute": "0.1.0",
+      "mqt.core": "3.11.0",
+      "mqt.qmap": "3.11.0",
+      "networkx": "3.6.1",
+      "numpy": "2.4.6",
+      "ortools": "9.15.6755",
+      "pydantic": "2.14.4",
+      "qiskit": "2.6.3",
+      "qiskit-qasm3-import": "0.6.0",
+      "scipy": "1.17.1"
+    },
+    "platform": "Windows-10-10.0.29716-SP0",
+    "python": "3.11.16 (main, Aug 25 2026, 13:59:19) [MSC v.1944 64 bit (AMD64)]",
+    "revision": "7508f7ae343d979db944a4b5eed297d4d7e6241f",
+    "threads": 16,
+    "tracked_changes": false
+  },
+  "files": {
+    "report.html": "04c30f28f62f03a59346c7469bae832cb5e424de8b96d33e35781090bed75fae",
+    "report.json": "62e40c6e13a5c084d1cf634bae4921592caf07318c9d1b1c07026425c1efd9f1"
+  },
+  "limitations": "Synthetic models. Unsigned SHA-256 inventory. External results have separate scope.",
+  "run": "crossing",
+  "schema_version": 1,
+  "status": "INVALID"
+}

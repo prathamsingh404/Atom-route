@@ -1,0 +1,156 @@
+{
+  "beams": [],
+  "capacity": {
+    "barrier": 2,
+    "cz": 1,
+    "measure": 2,
+    "move": 2,
+    "rx": 2,
+    "rz": 2
+  },
+  "clearance": 100,
+  "coordinates": "cartesian",
+  "description": "Synthetic clock and geometry, no device calibration",
+  "distance": "nm",
+  "durations": {
+    "barrier": 1,
+    "cz": 4,
+    "measure": 3,
+    "rx": 2,
+    "rz": 1
+  },
+  "edges": [
+    {
+      "controls": [],
+      "dst": "i000",
+      "duration": 5,
+      "enabled": true,
+      "src": "s000"
+    },
+    {
+      "controls": [],
+      "dst": "i001",
+      "duration": 6,
+      "enabled": true,
+      "src": "s000"
+    },
+    {
+      "controls": [],
+      "dst": "i000",
+      "duration": 6,
+      "enabled": true,
+      "src": "s001"
+    },
+    {
+      "controls": [],
+      "dst": "i001",
+      "duration": 5,
+      "enabled": true,
+      "src": "s001"
+    },
+    {
+      "controls": [],
+      "dst": "s000",
+      "duration": 5,
+      "enabled": true,
+      "src": "i000"
+    },
+    {
+      "controls": [],
+      "dst": "s001",
+      "duration": 6,
+      "enabled": true,
+      "src": "i000"
+    },
+    {
+      "controls": [],
+      "dst": "s000",
+      "duration": 6,
+      "enabled": true,
+      "src": "i001"
+    },
+    {
+      "controls": [],
+      "dst": "s001",
+      "duration": 5,
+      "enabled": true,
+      "src": "i001"
+    }
+  ],
+  "illumination": "local",
+  "interaction": 4500,
+  "measurement": "consume-and-hold",
+  "model": "discrete",
+  "name": "zoned-2-1",
+  "provenance": "synthetic",
+  "schema_version": 1,
+  "spacing": 1,
+  "spectator": 5000,
+  "speed": 2000,
+  "time": "ns",
+  "transfer": 1,
+  "traps": {
+    "i000": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        0,
+        10000
+      ],
+      "zone": "work"
+    },
+    "i001": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        4000,
+        10000
+      ],
+      "zone": "work"
+    },
+    "s000": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        0,
+        0
+      ],
+      "zone": "store"
+    },
+    "s001": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        4000,
+        0
+      ],
+      "zone": "store"
+    }
+  },
+  "zones": {
+    "store": {
+      "capacity": 2,
+      "gates": [
+        "rx",
+        "rz",
+        "measure"
+      ],
+      "kind": "storage",
+      "move": true
+    },
+    "work": {
+      "capacity": 2,
+      "gates": [
+        "rx",
+        "rz",
+        "cz"
+      ],
+      "kind": "interaction",
+      "move": true
+    }
+  }
+}

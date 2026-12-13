@@ -1,0 +1,406 @@
+{
+  "events": [
+    {
+      "active": [
+        "g0"
+      ],
+      "completed": [],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [],
+      "ns": 0,
+      "resources": {
+        "rz": [
+          "g0"
+        ]
+      }
+    },
+    {
+      "active": [
+        "g1"
+      ],
+      "completed": [
+        0
+      ],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [],
+      "ns": 1,
+      "resources": {
+        "rx": [
+          "g1"
+        ]
+      }
+    },
+    {
+      "active": [
+        "g2"
+      ],
+      "completed": [
+        0,
+        1
+      ],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [],
+      "ns": 3,
+      "resources": {
+        "rz": [
+          "g2"
+        ]
+      }
+    },
+    {
+      "active": [
+        "g3"
+      ],
+      "completed": [
+        0,
+        1,
+        2
+      ],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [],
+      "ns": 4,
+      "resources": {
+        "rz": [
+          "g3"
+        ]
+      }
+    },
+    {
+      "active": [
+        "g4"
+      ],
+      "completed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [],
+      "ns": 5,
+      "resources": {
+        "rx": [
+          "g4"
+        ]
+      }
+    },
+    {
+      "active": [
+        "g5"
+      ],
+      "completed": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [],
+      "ns": 7,
+      "resources": {
+        "rz": [
+          "g5"
+        ]
+      }
+    },
+    {
+      "active": [
+        "m6",
+        "m7"
+      ],
+      "completed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "held": {},
+      "measured": [],
+      "ns": 8,
+      "resources": {
+        "move": [
+          "m6",
+          "m7"
+        ]
+      }
+    },
+    {
+      "active": [],
+      "completed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "held": {
+        "0": "i000",
+        "1": "i001"
+      },
+      "measured": [],
+      "ns": 13,
+      "resources": {}
+    },
+    {
+      "active": [
+        "g6"
+      ],
+      "completed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "held": {
+        "0": "i000",
+        "1": "i001"
+      },
+      "measured": [],
+      "ns": 18,
+      "resources": {
+        "cz": [
+          "g6"
+        ]
+      }
+    },
+    {
+      "active": [
+        "m9"
+      ],
+      "completed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "held": {
+        "1": "i001"
+      },
+      "measured": [],
+      "ns": 22,
+      "resources": {
+        "move": [
+          "m9"
+        ]
+      }
+    },
+    {
+      "active": [
+        "m10"
+      ],
+      "completed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "held": {
+        "0": "s000"
+      },
+      "measured": [],
+      "ns": 27,
+      "resources": {
+        "move": [
+          "m10"
+        ]
+      }
+    },
+    {
+      "active": [
+        "g7"
+      ],
+      "completed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [],
+      "ns": 32,
+      "resources": {
+        "rz": [
+          "g7"
+        ]
+      }
+    },
+    {
+      "active": [
+        "g8"
+      ],
+      "completed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [],
+      "ns": 33,
+      "resources": {
+        "rx": [
+          "g8"
+        ]
+      }
+    },
+    {
+      "active": [
+        "g9"
+      ],
+      "completed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [],
+      "ns": 35,
+      "resources": {
+        "rz": [
+          "g9"
+        ]
+      }
+    },
+    {
+      "active": [
+        "g10"
+      ],
+      "completed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [],
+      "ns": 36,
+      "resources": {
+        "measure": [
+          "g10"
+        ]
+      }
+    },
+    {
+      "active": [
+        "g11"
+      ],
+      "completed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [
+        0
+      ],
+      "ns": 39,
+      "resources": {
+        "measure": [
+          "g11"
+        ]
+      }
+    },
+    {
+      "active": [],
+      "completed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [
+        0,
+        1
+      ],
+      "ns": 42,
+      "resources": {}
+    }
+  ],
+  "issues": [],
+  "profile": "discrete",
+  "status": "VALID"
+}

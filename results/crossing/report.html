@@ -1,0 +1,342 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AtomRoute · INVALID</title>
+<style>
+body{margin:32px auto;padding:0 18px;max-width:1060px;color:#152d41;background:#f3f6f7;font:16px/1.5 system-ui}
+header,nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px} header{justify-content:space-between}
+h1{font-size:30px;letter-spacing:-1px} h2{font-size:19px}
+section,details{padding:18px;margin:16px 0;background:white;border:1px solid #cedbe0;border-radius:10px}
+button,select{font:inherit;color:white;background:#195d68;border:0;padding:7px 16px;border-radius:6px;cursor:pointer}
+input{flex:1;accent-color:#195d68}canvas,svg{width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+strong{color:#a12e21} summary{cursor:pointer}
+</style><header><h1>AtomRoute / zoned-2-1</h1><strong>INVALID · discrete</strong></header>
+baseline · 2 atoms · 42 ns · Synthetic clock and geometry, no device calibration
+<section><h2>Execution replay</h2><canvas width="960" height="350" aria-label="Atom positions"></canvas>
+<nav><button id="prev">− Step</button><button id="play">Play</button><button id="next">Step +</button>
+<input type="range" id="time" aria-label="Time" min="0" step=".01"><output id="stamp"></output>
+<select aria-label="Speed" id="speed"><option value=".25">¼×</option><option selected value="1">1×</option><option value="4">4×</option></select></nav>
+<p id="active"></p><pre>[
+  {
+    &quot;code&quot;: &quot;MIN_SEPARATION_VIOLATION&quot;,
+    &quot;severity&quot;: &quot;error&quot;,
+    &quot;operations&quot;: [
+      &quot;m6&quot;,
+      &quot;m7&quot;
+    ],
+    &quot;atoms&quot;: [
+      0,
+      1
+    ],
+    &quot;interval&quot;: [
+      8,
+      14
+    ],
+    &quot;resource&quot;: null,
+    &quot;expected&quot;: &quot;&gt;= 100 nm&quot;,
+    &quot;observed&quot;: &quot;0 nm at 11 ns, ((0, 0), (4000, 10000), 8, 6), ((4000, 0), (0, 10000), 8, 6)&quot;,
+    &quot;repair&quot;: &quot;split&quot;
+  }
+]</pre></section>
+<section><h2>Timeline · ns</h2><p>Teal movement · navy rotation · rust CZ · purple readout · ochre transfer</p></section>
+<details><summary>Operations, resources and logical dependencies</summary><pre>[
+  {
+    &quot;id&quot;: &quot;g0&quot;,
+    &quot;interval_ns&quot;: [
+      0,
+      1
+    ],
+    &quot;atoms&quot;: [
+      0
+    ],
+    &quot;resource&quot;: &quot;rz&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: 0,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;g1&quot;,
+    &quot;interval_ns&quot;: [
+      1,
+      3
+    ],
+    &quot;atoms&quot;: [
+      0
+    ],
+    &quot;resource&quot;: &quot;rx&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: 1,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;g2&quot;,
+    &quot;interval_ns&quot;: [
+      3,
+      4
+    ],
+    &quot;atoms&quot;: [
+      0
+    ],
+    &quot;resource&quot;: &quot;rz&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: 2,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;g3&quot;,
+    &quot;interval_ns&quot;: [
+      4,
+      5
+    ],
+    &quot;atoms&quot;: [
+      1
+    ],
+    &quot;resource&quot;: &quot;rz&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: 3,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;g4&quot;,
+    &quot;interval_ns&quot;: [
+      5,
+      7
+    ],
+    &quot;atoms&quot;: [
+      1
+    ],
+    &quot;resource&quot;: &quot;rx&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: 4,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;g5&quot;,
+    &quot;interval_ns&quot;: [
+      7,
+      8
+    ],
+    &quot;atoms&quot;: [
+      1
+    ],
+    &quot;resource&quot;: &quot;rz&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: 5,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;m6&quot;,
+    &quot;interval_ns&quot;: [
+      8,
+      14
+    ],
+    &quot;atoms&quot;: [
+      0
+    ],
+    &quot;resource&quot;: &quot;move&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: null,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;m7&quot;,
+    &quot;interval_ns&quot;: [
+      8,
+      14
+    ],
+    &quot;atoms&quot;: [
+      1
+    ],
+    &quot;resource&quot;: &quot;move&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: null,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;g6&quot;,
+    &quot;interval_ns&quot;: [
+      18,
+      22
+    ],
+    &quot;atoms&quot;: [
+      0,
+      1
+    ],
+    &quot;resource&quot;: &quot;cz&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: 6,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;m9&quot;,
+    &quot;interval_ns&quot;: [
+      22,
+      27
+    ],
+    &quot;atoms&quot;: [
+      0
+    ],
+    &quot;resource&quot;: &quot;move&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: null,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;m10&quot;,
+    &quot;interval_ns&quot;: [
+      27,
+      32
+    ],
+    &quot;atoms&quot;: [
+      1
+    ],
+    &quot;resource&quot;: &quot;move&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: null,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;g7&quot;,
+    &quot;interval_ns&quot;: [
+      32,
+      33
+    ],
+    &quot;atoms&quot;: [
+      1
+    ],
+    &quot;resource&quot;: &quot;rz&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: 7,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;g8&quot;,
+    &quot;interval_ns&quot;: [
+      33,
+      35
+    ],
+    &quot;atoms&quot;: [
+      1
+    ],
+    &quot;resource&quot;: &quot;rx&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: 8,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;g9&quot;,
+    &quot;interval_ns&quot;: [
+      35,
+      36
+    ],
+    &quot;atoms&quot;: [
+      1
+    ],
+    &quot;resource&quot;: &quot;rz&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: 9,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;g10&quot;,
+    &quot;interval_ns&quot;: [
+      36,
+      39
+    ],
+    &quot;atoms&quot;: [
+      0
+    ],
+    &quot;resource&quot;: &quot;measure&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: 10,
+    &quot;predecessors&quot;: []
+  },
+  {
+    &quot;id&quot;: &quot;g11&quot;,
+    &quot;interval_ns&quot;: [
+      39,
+      42
+    ],
+    &quot;atoms&quot;: [
+      1
+    ],
+    &quot;resource&quot;: &quot;measure&quot;,
+    &quot;controls&quot;: [],
+    &quot;gate&quot;: 11,
+    &quot;predecessors&quot;: []
+  }
+]</pre></details>
+<details><summary>Initial placement and used paths</summary></details>
+<details open><summary>Execution data and verification</summary><pre>{
+  &quot;status&quot;: &quot;INVALID&quot;,
+  &quot;profile&quot;: &quot;discrete&quot;,
+  &quot;issues&quot;: [
+    {
+      &quot;code&quot;: &quot;MIN_SEPARATION_VIOLATION&quot;,
+      &quot;severity&quot;: &quot;error&quot;,
+      &quot;operations&quot;: [
+        &quot;m6&quot;,
+        &quot;m7&quot;
+      ],
+      &quot;atoms&quot;: [
+        0,
+        1
+      ],
+      &quot;interval&quot;: [
+        8,
+        14
+      ],
+      &quot;resource&quot;: null,
+      &quot;expected&quot;: &quot;&gt;= 100 nm&quot;,
+      &quot;observed&quot;: &quot;0 nm at 11 ns, ((0, 0), (4000, 10000), 8, 6), ((4000, 0), (0, 10000), 8, 6)&quot;,
+      &quot;repair&quot;: &quot;split&quot;
+    }
+  ],
+  &quot;events&quot;: []
+}</pre></details>
+<p>Run <code>atomroute reproduce RUN_DIRECTORY</code> on a saved compilation. All estimates are model-specific.</p>
+<script>const data={"s": {"schema_version": 1, "architecture": "dcbe14c25491d357a064829d2e3b81678882b81730a6a248fcebee38c6d4980e", "circuit": "1198fd0fa4afbce65683d6a4a58ad867a38df7b619c7707f70beb2ee28519769", "mapping": [0, 1], "initial": ["s000", "s001"], "method": "baseline", "seed": 0, "config": {}, "producer": "atomroute-0.1", "cost_version": 1, "ops": [{"id": "g0", "kind": "rz", "start": 0, "duration": 1, "atoms": [0], "src": null, "dst": null, "gate": 0, "params": [-1.5707963267948966], "bits": []}, {"id": "g1", "kind": "rx", "start": 1, "duration": 2, "atoms": [0], "src": null, "dst": null, "gate": 1, "params": [-1.5707963267948966], "bits": []}, {"id": "g2", "kind": "rz", "start": 3, "duration": 1, "atoms": [0], "src": null, "dst": null, "gate": 2, "params": [-1.5707963267948966], "bits": []}, {"id": "g3", "kind": "rz", "start": 4, "duration": 1, "atoms": [1], "src": null, "dst": null, "gate": 3, "params": [-1.5707963267948966], "bits": []}, {"id": "g4", "kind": "rx", "start": 5, "duration": 2, "atoms": [1], "src": null, "dst": null, "gate": 4, "params": [-1.5707963267948966], "bits": []}, {"id": "g5", "kind": "rz", "start": 7, "duration": 1, "atoms": [1], "src": null, "dst": null, "gate": 5, "params": [-1.5707963267948966], "bits": []}, {"id": "m6", "kind": "move", "start": 8, "duration": 6, "atoms": [0], "src": "s000", "dst": "i001", "gate": null, "params": [], "bits": []}, {"id": "m7", "kind": "move", "start": 8, "duration": 6, "atoms": [1], "src": "s001", "dst": "i000", "gate": null, "params": [], "bits": []}, {"id": "g6", "kind": "cz", "start": 18, "duration": 4, "atoms": [0, 1], "src": null, "dst": null, "gate": 6, "params": [], "bits": []}, {"id": "m9", "kind": "move", "start": 22, "duration": 5, "atoms": [0], "src": "i000", "dst": "s000", "gate": null, "params": [], "bits": []}, {"id": "m10", "kind": "move", "start": 27, "duration": 5, "atoms": [1], "src": "i001", "dst": "s001", "gate": null, "params": [], "bits": []}, {"id": "g7", "kind": "rz", "start": 32, "duration": 1, "atoms": [1], "src": null, "dst": null, "gate": 7, "params": [-1.5707963267948966], "bits": []}, {"id": "g8", "kind": "rx", "start": 33, "duration": 2, "atoms": [1], "src": null, "dst": null, "gate": 8, "params": [-1.5707963267948966], "bits": []}, {"id": "g9", "kind": "rz", "start": 35, "duration": 1, "atoms": [1], "src": null, "dst": null, "gate": 9, "params": [-1.5707963267948966], "bits": []}, {"id": "g10", "kind": "measure", "start": 36, "duration": 3, "atoms": [0], "src": null, "dst": null, "gate": 10, "params": [], "bits": [0]}, {"id": "g11", "kind": "measure", "start": 39, "duration": 3, "atoms": [1], "src": null, "dst": null, "gate": 11, "params": [], "bits": [1]}]}, "h": {"schema_version": 1, "name": "zoned-2-1", "provenance": "synthetic", "description": "Synthetic clock and geometry, no device calibration", "distance": "nm", "time": "ns", "coordinates": "cartesian", "model": "discrete", "beams": [], "spacing": 1, "transfer": 1, "zones": {"store": {"kind": "storage", "capacity": 2, "gates": ["rx", "rz", "measure"], "move": true}, "work": {"kind": "interaction", "capacity": 2, "gates": ["rx", "rz", "cz"], "move": true}}, "traps": {"i000": {"xy": [0, 10000], "zone": "work", "available": true, "gates": null, "kind": "abstract"}, "i001": {"xy": [4000, 10000], "zone": "work", "available": true, "gates": null, "kind": "abstract"}, "s000": {"xy": [0, 0], "zone": "store", "available": true, "gates": null, "kind": "abstract"}, "s001": {"xy": [4000, 0], "zone": "store", "available": true, "gates": null, "kind": "abstract"}}, "edges": [{"src": "s000", "dst": "i000", "duration": 5, "enabled": true, "controls": []}, {"src": "s000", "dst": "i001", "duration": 6, "enabled": true, "controls": []}, {"src": "s001", "dst": "i000", "duration": 6, "enabled": true, "controls": []}, {"src": "s001", "dst": "i001", "duration": 5, "enabled": true, "controls": []}, {"src": "i000", "dst": "s000", "duration": 5, "enabled": true, "controls": []}, {"src": "i000", "dst": "s001", "duration": 6, "enabled": true, "controls": []}, {"src": "i001", "dst": "s000", "duration": 6, "enabled": true, "controls": []}, {"src": "i001", "dst": "s001", "duration": 5, "enabled": true, "controls": []}], "capacity": {"barrier": 2, "cz": 1, "measure": 2, "move": 2, "rx": 2, "rz": 2}, "durations": {"barrier": 1, "cz": 4, "measure": 3, "rx": 2, "rz": 1}, "clearance": 100, "interaction": 4500, "spectator": 5000, "speed": 2000, "measurement": "consume-and-hold", "illumination": "local"}, "issues": [{"code": "MIN_SEPARATION_VIOLATION", "severity": "error", "operations": ["m6", "m7"], "atoms": [0, 1], "interval": [8, 14], "resource": null, "expected": "\u003e= 100 nm", "observed": "0 nm at 11 ns, ((0, 0), (4000, 10000), 8, 6), ((4000, 0), (0, 10000), 8, 6)", "repair": "split"}]};
+const $=id=>document.getElementById(id), {h,s,issues}=data, bar=$('time');
+const ctx=document.querySelector('canvas').getContext('2d'), ops=s.ops.slice().sort((a,b)=>a.start-b.start);
+const times=[...new Set([0,...ops.flatMap(o=>[o.start,o.start+o.duration])])].sort((a,b)=>a-b);
+const end=times.at(-1); bar.max=end;bar.value=0;
+const points=Object.values(h.traps).map(t=>t.xy);
+const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);
+const X=Math.min(...xs),Y=Math.min(...ys);
+const scale=Math.min(780/Math.max(1,Math.max(...xs)-X),245/Math.max(1,Math.max(...ys)-Y));
+function xy(k){const p=h.traps[k]?.xy||[X,Y];return [480+(p[0]-(X+Math.max(...xs))/2)*scale,175-(p[1]-(Y+Math.max(...ys))/2)*scale]}
+function line(a,b,c,w=1){ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b);ctx.strokeStyle=c;ctx.lineWidth=w;ctx.stroke()}
+function dot([x,y],r,c){ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=c;ctx.fill()}
+function draw(){
+ const t=+bar.value; $('stamp').textContent=t.toFixed(2)+' ns';
+ ctx.clearRect(0,0,960,350);ctx.font='14px system-ui';ctx.textAlign='center';
+ const pos=s.initial.map(xy),active=ops.filter(o=>o.start<=t&&o.start+o.duration>t);
+ if(points.length<=12){
+   for(const [id,zone] of Object.entries(h.zones)){
+     const loc=Object.keys(h.traps).filter(k=>h.traps[k].zone===id).map(xy);
+     if(!loc.length)continue;
+     const y=loc[0][1];
+     ctx.fillStyle='#edf4f6';ctx.fillRect(12,y-34,936,72);
+     ctx.fillStyle='#2d5664';ctx.textAlign='left';ctx.fillText(zone.kind.toUpperCase(),30,y+4);ctx.textAlign='center'
+   }
+ }
+ for(const e of h.edges)if(e.enabled)line(xy(e.src),xy(e.dst),'#e3eaec');
+ for(const k of Object.keys(h.traps)){const p=xy(k);dot(p,6,'#91a9bb');ctx.fillStyle='#354652';ctx.fillText(k,p[0],p[1]+33)}
+ for(const o of ops)if(o.kind==='move'){
+   const a=xy(o.src),b=xy(o.dst),f=Math.max(0,Math.min(1,(t-o.start)/o.duration));
+   if(t>=o.start)pos[o.atoms[0]]=a.map((v,i)=>v+f*(b[i]-v));
+   if(issues.some(d=>d.operations.includes(o.id)))line(a,b,'#cc432a',3);
+ }
+ for(const o of active)if(o.kind==='cz'&&o.atoms.every(i=>pos[i]))line(...o.atoms.map(i=>pos[i]),'#b44c28',5);
+ pos.forEach((p,i)=>{const op=active.find(o=>o.atoms.includes(i));
+ dot(p,16,issues.some(d=>d.atoms.includes(i))?'#c13b23':op?'#087a72':'#18364a');
+ ctx.fillStyle='white';ctx.fillText('a'+i,p[0],p[1]+5)});
+ $('active').textContent=active.map(o=>o.id+' · '+o.kind+' ('+o.atoms.join(', ')+')').join('   ')||'No active instructions';
+}
+let running=false,last=0;
+function stop(){running=false;$('play').textContent='Play'}
+function tick(now){if(!running)return;bar.value=+bar.value+(now-last)*end*parseFloat($('speed').value)/10000;last=now;draw();if(+bar.value>=end)stop();else requestAnimationFrame(tick)}
+$('play').onclick=()=>{if(running){stop();return}if(+bar.value>=end)bar.value=0;running=true;last=performance.now();$('play').textContent='Pause';requestAnimationFrame(tick)};
+$('prev').onclick=()=>{stop();bar.value=times.filter(t=>t<+bar.value).at(-1)??0;draw()};
+$('next').onclick=()=>{stop();bar.value=times.find(t=>t>+bar.value)??end;draw()};
+bar.oninput=()=>{stop();draw()};draw();
+</script></html>

@@ -1,0 +1,178 @@
+{
+  "analysis": {
+    "added_ns": 0,
+    "added_um": -1.5406592285380174,
+    "attempts": 9,
+    "initial": {
+      "atoms": [
+        0,
+        1
+      ],
+      "code": "MIN_SEPARATION_VIOLATION",
+      "expected": ">= 100 nm",
+      "interval": [
+        8,
+        14
+      ],
+      "observed": "0 nm at 11 ns, ((0, 0), (4000, 10000), 8, 6), ((4000, 0), (0, 10000), 8, 6)",
+      "operations": [
+        "m6",
+        "m7"
+      ],
+      "repair": "split",
+      "resource": null,
+      "severity": "error"
+    },
+    "runtime_s": 0.00976240000454709,
+    "status": "REPAIRED",
+    "trials": [
+      {
+        "status": "INVALID",
+        "strategy": "split",
+        "violations": [
+          "INVALID_SOURCE_OCCUPANCY"
+        ]
+      },
+      {
+        "status": "INVALID",
+        "strategy": "reassign",
+        "violations": [
+          "MIN_SEPARATION_VIOLATION"
+        ]
+      },
+      {
+        "status": "INVALID",
+        "strategy": "reassign",
+        "violations": [
+          "OCCUPIED_DESTINATION"
+        ]
+      },
+      {
+        "status": "INVALID",
+        "strategy": "reroute",
+        "violations": [
+          "OCCUPIED_DESTINATION"
+        ]
+      },
+      {
+        "status": "INVALID",
+        "strategy": "split",
+        "violations": [
+          "INVALID_SOURCE_OCCUPANCY"
+        ]
+      },
+      {
+        "status": "INVALID",
+        "strategy": "reassign",
+        "violations": [
+          "OCCUPIED_DESTINATION"
+        ]
+      },
+      {
+        "status": "INVALID",
+        "strategy": "reassign",
+        "violations": [
+          "MIN_SEPARATION_VIOLATION"
+        ]
+      },
+      {
+        "status": "INVALID",
+        "strategy": "reroute",
+        "violations": [
+          "OCCUPIED_DESTINATION"
+        ]
+      },
+      {
+        "status": "VALID",
+        "strategy": "exchange destinations",
+        "violations": []
+      }
+    ]
+  },
+  "architecture": "dcbe14c25491d357a064829d2e3b81678882b81730a6a248fcebee38c6d4980e",
+  "circuit": "1198fd0fa4afbce65683d6a4a58ad867a38df7b619c7707f70beb2ee28519769",
+  "config": {
+    "horizon": 200,
+    "method": "repair",
+    "options": {
+      "cost": true,
+      "critical": true,
+      "fixed_order": false,
+      "grouping": true,
+      "lookahead": 2,
+      "parallel": true,
+      "placement": "interaction",
+      "reuse": true,
+      "selection": "greedy"
+    },
+    "seconds": 15,
+    "seed": 0
+  },
+  "controller_s": 0.00976240000454709,
+  "final": {
+    "0": "s000",
+    "1": "s001"
+  },
+  "frontend_s": 0.013643699989188462,
+  "gates": 12,
+  "initial": [
+    "s000",
+    "s001"
+  ],
+  "issues": [],
+  "metrics": {
+    "atom_motion_ns": [
+      10,
+      10
+    ],
+    "atom_moves": [
+      2,
+      2
+    ],
+    "atom_um": [
+      20.0,
+      20.0
+    ],
+    "buffer_visits": 0,
+    "cz_stages": 1,
+    "distance_um": 40.0,
+    "factors": {
+      "coherence": 0.9996200721908556,
+      "gate": 0.9422729849088165,
+      "spectator": 1.0,
+      "survival": 0.9960079893439915,
+      "transfer": 1.0
+    },
+    "gate_count": 12,
+    "idle_atom_ns": 38,
+    "interaction_utilization": 0.27380952380952384,
+    "makespan_ns": 42,
+    "max_um": 20.0,
+    "mean_gates": 0.5238095238095238,
+    "mean_um": 20.0,
+    "movement_batches": 3,
+    "moves": 4,
+    "negative_log_score": 0.0638402534907922,
+    "peak_gates": 1,
+    "spectator_atom_ns": 0,
+    "synthetic_score": 0.9381548545241114,
+    "transfers": 0,
+    "utilization": {
+      "barrier": 0.0,
+      "cz": 0.09523809523809523,
+      "measure": 0.07142857142857142,
+      "move": 0.23809523809523808,
+      "rx": 0.07142857142857142,
+      "rz": 0.07142857142857142
+    },
+    "zone_transitions": 4
+  },
+  "profile": "discrete",
+  "qubits": 2,
+  "schedule": "ef947cc14f567bdd8d8875f9fcc2c8885c866a86e04358f4fa5f6afea71ae9c0",
+  "semantics": "NUMERICAL",
+  "source": "ae0cd142574796138ef95bd28378ae0a56b611999e3e31369cdacefe51a7b825",
+  "status": "VALID",
+  "total_s": 0.04265059999306686,
+  "validation_s": 0.0019512000144459307
+}

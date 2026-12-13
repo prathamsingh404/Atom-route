@@ -1,0 +1,9 @@
+{
+  "coherence_ns": 100000.0,
+  "cz": 0.99,
+  "local": 0.999,
+  "loss_per_um": 0.0001,
+  "measure": 0.98,
+  "spectator_per_ns": 0.0002,
+  "transfer": 0.999
+}
