@@ -30,3 +30,11 @@ protocol separately if the panel influences later decisions.
   Python overhead and fluctuating host load. No isolated peak-memory estimate.
   A repeat may use warmed imports or caches. Trial zero is not a fresh process.
   Raw results override any rounded table.
+
+## Post-evaluation experiment
+
+Following the 64/100 wire failures, add two rows of via traps at y = 3000 and
+7000 nm and explicit vertical access from storage and work. Retain original speed,
+clearance, interaction radius, and capacities. Three trials per failed cell under
+the same 15 s planning budget. Separate new topology, never pool results. Also
+give the unchanged four-wire serial model 60 seconds once. This is exploratory.

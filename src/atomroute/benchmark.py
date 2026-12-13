@@ -24,7 +24,7 @@ from .workloads import FAMILIES, generate
 
 
 def benchmark(root: Path, suite: str = "development", include_external: bool = False) -> dict:
-    if suite not in ("development", "evaluation"):
+    if suite not in ("development", "evaluation", "followup"):
         raise ValueError("unknown suite")
     root.mkdir(parents=True, exist_ok=False)
     rows = []
@@ -108,7 +108,15 @@ def benchmark(root: Path, suite: str = "development", include_external: bool = F
         print(len(rows), study, name, n, method, row["status"], flush=True)
         return schedule if row["status"] == "VALID" else None
 
-    if suite == "development":
+    if suite == "followup":
+        from .corridor import corridor
+
+        for n in (64, 100):
+            for name in ("pairs", "star"):
+                for trial in range(3):
+                    run("corridor", name, n, corridor(n), trial=trial)
+        run("extended", "chain", 4, zoned(4), "exact", limit=60)
+    elif suite == "development":
         for name in ("ghz", "pairs", "chain"):
             for method in ("baseline", "heuristic"):
                 run("development", name, 4, zoned(4, 2, 2), method)
