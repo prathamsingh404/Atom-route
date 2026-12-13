@@ -17,11 +17,11 @@ class Record(BaseModel):
         return sha(canonical(self.model_dump(mode="json")).encode())
 
     def write(self, path: str | Path) -> None:
-        save(path,self.model_dump(mode="json"))
+        save(path, self.model_dump(mode="json"))
 
 
 def canonical(data: object) -> str:
-    return json.dumps(data,sort_keys=True,allow_nan=False,separators=(",",":"))
+    return json.dumps(data, sort_keys=True, allow_nan=False, separators=(",", ":"))
 
 
 def sha(data: bytes) -> str:
@@ -29,6 +29,6 @@ def sha(data: bytes) -> str:
 
 
 def save(path: str | Path, data: object) -> None:
-    path=Path(path)
+    path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes((json.dumps(data,sort_keys=True,indent=2,allow_nan=False)+"\n").encode())
+    path.write_bytes((json.dumps(data, sort_keys=True, indent=2, allow_nan=False) + "\n").encode())
