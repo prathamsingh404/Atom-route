@@ -34,9 +34,13 @@ def route(h: Hardware, g: nx.DiGraph, source: str, target: str, blocked: set[str
         return []
 
     def cost(a, b, attrs):
-        if b in blocked or any(
-            obstructed(h.traps[a].xy, h.traps[b].xy, h.traps[k].xy, h.clearance) for k in blocked
-        ):
+        # Only the set of occupied sites changes between searches on this graph.
+        if "obstacles" not in attrs:
+            p, q = h.traps[a].xy, h.traps[b].xy
+            attrs["obstacles"] = frozenset(
+                k for k, t in h.traps.items() if obstructed(p, q, t.xy, h.clearance)
+            )
+        if not attrs["obstacles"].isdisjoint(blocked):
             return None
         return attrs["weight"]
 
