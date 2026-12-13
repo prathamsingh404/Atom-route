@@ -1,0 +1,107 @@
+{
+  "$defs": {
+    "Gate": {
+      "additionalProperties": false,
+      "properties": {
+        "bits": {
+          "default": [],
+          "items": {
+            "type": "integer"
+          },
+          "title": "Bits",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "integer"
+        },
+        "kind": {
+          "enum": [
+            "rx",
+            "rz",
+            "cz",
+            "measure",
+            "barrier"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "origin": {
+          "title": "Origin",
+          "type": "integer"
+        },
+        "params": {
+          "default": [],
+          "items": {
+            "type": "number"
+          },
+          "title": "Params",
+          "type": "array"
+        },
+        "pred": {
+          "default": [],
+          "items": {
+            "type": "integer"
+          },
+          "title": "Pred",
+          "type": "array"
+        },
+        "qubits": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Qubits",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "qubits",
+        "origin"
+      ],
+      "title": "Gate",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "basis": {
+      "default": "rx,rz,cz / level 0 per instruction / no coupling map",
+      "title": "Basis",
+      "type": "string"
+    },
+    "bits": {
+      "title": "Bits",
+      "type": "integer"
+    },
+    "frontend": {
+      "default": "2.6.3",
+      "title": "Frontend",
+      "type": "string"
+    },
+    "gates": {
+      "items": {
+        "$ref": "#/$defs/Gate"
+      },
+      "title": "Gates",
+      "type": "array"
+    },
+    "n": {
+      "title": "N",
+      "type": "integer"
+    },
+    "phase": {
+      "title": "Phase",
+      "type": "number"
+    }
+  },
+  "required": [
+    "n",
+    "bits",
+    "gates",
+    "phase"
+  ],
+  "title": "Circuit",
+  "type": "object"
+}

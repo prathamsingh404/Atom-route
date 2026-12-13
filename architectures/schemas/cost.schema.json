@@ -1,0 +1,53 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "coherence_ns": {
+      "default": 100000,
+      "exclusiveMinimum": 0,
+      "title": "Coherence Ns",
+      "type": "number"
+    },
+    "cz": {
+      "default": 0.99,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Cz",
+      "type": "number"
+    },
+    "local": {
+      "default": 0.999,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Local",
+      "type": "number"
+    },
+    "loss_per_um": {
+      "default": 0.0001,
+      "minimum": 0,
+      "title": "Loss Per Um",
+      "type": "number"
+    },
+    "measure": {
+      "default": 0.98,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Measure",
+      "type": "number"
+    },
+    "spectator_per_ns": {
+      "default": 0.0002,
+      "minimum": 0,
+      "title": "Spectator Per Ns",
+      "type": "number"
+    },
+    "transfer": {
+      "default": 0.999,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Transfer",
+      "type": "number"
+    }
+  },
+  "title": "Cost",
+  "type": "object"
+}

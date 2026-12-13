@@ -1,0 +1,364 @@
+{
+  "beams": [],
+  "capacity": {
+    "barrier": 4,
+    "cz": 2,
+    "measure": 4,
+    "move": 2,
+    "rx": 4,
+    "rz": 4
+  },
+  "clearance": 100,
+  "coordinates": "cartesian",
+  "description": "Synthetic clock and geometry, no device calibration",
+  "distance": "nm",
+  "durations": {
+    "barrier": 1,
+    "cz": 4,
+    "measure": 3,
+    "rx": 2,
+    "rz": 1
+  },
+  "edges": [
+    {
+      "controls": [],
+      "dst": "i000",
+      "duration": 5,
+      "enabled": true,
+      "src": "s000"
+    },
+    {
+      "controls": [],
+      "dst": "i001",
+      "duration": 6,
+      "enabled": true,
+      "src": "s000"
+    },
+    {
+      "controls": [],
+      "dst": "i002",
+      "duration": 10,
+      "enabled": true,
+      "src": "s000"
+    },
+    {
+      "controls": [],
+      "dst": "i003",
+      "duration": 12,
+      "enabled": true,
+      "src": "s000"
+    },
+    {
+      "controls": [],
+      "dst": "i000",
+      "duration": 6,
+      "enabled": true,
+      "src": "s001"
+    },
+    {
+      "controls": [],
+      "dst": "i001",
+      "duration": 5,
+      "enabled": true,
+      "src": "s001"
+    },
+    {
+      "controls": [],
+      "dst": "i002",
+      "duration": 8,
+      "enabled": true,
+      "src": "s001"
+    },
+    {
+      "controls": [],
+      "dst": "i003",
+      "duration": 10,
+      "enabled": true,
+      "src": "s001"
+    },
+    {
+      "controls": [],
+      "dst": "i000",
+      "duration": 10,
+      "enabled": true,
+      "src": "s002"
+    },
+    {
+      "controls": [],
+      "dst": "i001",
+      "duration": 8,
+      "enabled": true,
+      "src": "s002"
+    },
+    {
+      "controls": [],
+      "dst": "i002",
+      "duration": 5,
+      "enabled": true,
+      "src": "s002"
+    },
+    {
+      "controls": [],
+      "dst": "i003",
+      "duration": 6,
+      "enabled": true,
+      "src": "s002"
+    },
+    {
+      "controls": [],
+      "dst": "i000",
+      "duration": 12,
+      "enabled": true,
+      "src": "s003"
+    },
+    {
+      "controls": [],
+      "dst": "i001",
+      "duration": 10,
+      "enabled": true,
+      "src": "s003"
+    },
+    {
+      "controls": [],
+      "dst": "i002",
+      "duration": 6,
+      "enabled": true,
+      "src": "s003"
+    },
+    {
+      "controls": [],
+      "dst": "i003",
+      "duration": 5,
+      "enabled": true,
+      "src": "s003"
+    },
+    {
+      "controls": [],
+      "dst": "s000",
+      "duration": 5,
+      "enabled": true,
+      "src": "i000"
+    },
+    {
+      "controls": [],
+      "dst": "s001",
+      "duration": 6,
+      "enabled": true,
+      "src": "i000"
+    },
+    {
+      "controls": [],
+      "dst": "s002",
+      "duration": 10,
+      "enabled": true,
+      "src": "i000"
+    },
+    {
+      "controls": [],
+      "dst": "s003",
+      "duration": 12,
+      "enabled": true,
+      "src": "i000"
+    },
+    {
+      "controls": [],
+      "dst": "s000",
+      "duration": 6,
+      "enabled": true,
+      "src": "i001"
+    },
+    {
+      "controls": [],
+      "dst": "s001",
+      "duration": 5,
+      "enabled": true,
+      "src": "i001"
+    },
+    {
+      "controls": [],
+      "dst": "s002",
+      "duration": 8,
+      "enabled": true,
+      "src": "i001"
+    },
+    {
+      "controls": [],
+      "dst": "s003",
+      "duration": 10,
+      "enabled": true,
+      "src": "i001"
+    },
+    {
+      "controls": [],
+      "dst": "s000",
+      "duration": 10,
+      "enabled": true,
+      "src": "i002"
+    },
+    {
+      "controls": [],
+      "dst": "s001",
+      "duration": 8,
+      "enabled": true,
+      "src": "i002"
+    },
+    {
+      "controls": [],
+      "dst": "s002",
+      "duration": 5,
+      "enabled": true,
+      "src": "i002"
+    },
+    {
+      "controls": [],
+      "dst": "s003",
+      "duration": 6,
+      "enabled": true,
+      "src": "i002"
+    },
+    {
+      "controls": [],
+      "dst": "s000",
+      "duration": 12,
+      "enabled": true,
+      "src": "i003"
+    },
+    {
+      "controls": [],
+      "dst": "s001",
+      "duration": 10,
+      "enabled": true,
+      "src": "i003"
+    },
+    {
+      "controls": [],
+      "dst": "s002",
+      "duration": 6,
+      "enabled": true,
+      "src": "i003"
+    },
+    {
+      "controls": [],
+      "dst": "s003",
+      "duration": 5,
+      "enabled": true,
+      "src": "i003"
+    }
+  ],
+  "illumination": "local",
+  "interaction": 4500,
+  "measurement": "consume-and-hold",
+  "model": "discrete",
+  "name": "zoned-4-2",
+  "provenance": "synthetic",
+  "schema_version": 1,
+  "spacing": 1,
+  "spectator": 5000,
+  "speed": 2000,
+  "time": "ns",
+  "transfer": 1,
+  "traps": {
+    "i000": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        0,
+        10000
+      ],
+      "zone": "work"
+    },
+    "i001": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        4000,
+        10000
+      ],
+      "zone": "work"
+    },
+    "i002": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        16000,
+        10000
+      ],
+      "zone": "work"
+    },
+    "i003": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        20000,
+        10000
+      ],
+      "zone": "work"
+    },
+    "s000": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        0,
+        0
+      ],
+      "zone": "store"
+    },
+    "s001": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        4000,
+        0
+      ],
+      "zone": "store"
+    },
+    "s002": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        16000,
+        0
+      ],
+      "zone": "store"
+    },
+    "s003": {
+      "available": true,
+      "gates": null,
+      "kind": "abstract",
+      "xy": [
+        20000,
+        0
+      ],
+      "zone": "store"
+    }
+  },
+  "zones": {
+    "store": {
+      "capacity": 4,
+      "gates": [
+        "rx",
+        "rz",
+        "measure"
+      ],
+      "kind": "storage",
+      "move": true
+    },
+    "work": {
+      "capacity": 4,
+      "gates": [
+        "rx",
+        "rz",
+        "cz"
+      ],
+      "kind": "interaction",
+      "move": true
+    }
+  }
+}

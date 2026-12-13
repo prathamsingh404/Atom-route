@@ -1,0 +1,334 @@
+{
+  "$defs": {
+    "Edge": {
+      "additionalProperties": false,
+      "properties": {
+        "controls": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Controls",
+          "type": "array"
+        },
+        "dst": {
+          "title": "Dst",
+          "type": "string"
+        },
+        "duration": {
+          "exclusiveMinimum": 0,
+          "title": "Duration",
+          "type": "integer"
+        },
+        "enabled": {
+          "default": true,
+          "title": "Enabled",
+          "type": "boolean"
+        },
+        "src": {
+          "title": "Src",
+          "type": "string"
+        }
+      },
+      "required": [
+        "src",
+        "dst",
+        "duration"
+      ],
+      "title": "Edge",
+      "type": "object"
+    },
+    "Trap": {
+      "additionalProperties": false,
+      "properties": {
+        "available": {
+          "default": true,
+          "title": "Available",
+          "type": "boolean"
+        },
+        "gates": {
+          "anyOf": [
+            {
+              "items": {
+                "enum": [
+                  "rx",
+                  "rz",
+                  "cz",
+                  "measure",
+                  "barrier"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Gates"
+        },
+        "kind": {
+          "default": "abstract",
+          "enum": [
+            "abstract",
+            "static",
+            "buffer",
+            "readout"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "xy": {
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "title": "Xy",
+          "type": "array"
+        },
+        "zone": {
+          "title": "Zone",
+          "type": "string"
+        }
+      },
+      "required": [
+        "xy",
+        "zone"
+      ],
+      "title": "Trap",
+      "type": "object"
+    },
+    "Zone": {
+      "additionalProperties": false,
+      "properties": {
+        "capacity": {
+          "exclusiveMinimum": 0,
+          "title": "Capacity",
+          "type": "integer"
+        },
+        "gates": {
+          "items": {
+            "enum": [
+              "rx",
+              "rz",
+              "cz",
+              "measure",
+              "barrier"
+            ],
+            "type": "string"
+          },
+          "title": "Gates",
+          "type": "array"
+        },
+        "kind": {
+          "enum": [
+            "storage",
+            "interaction",
+            "readout",
+            "buffer"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "move": {
+          "default": true,
+          "title": "Move",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind",
+        "capacity",
+        "gates"
+      ],
+      "title": "Zone",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "beams": {
+      "default": [],
+      "items": {
+        "maxItems": 2,
+        "minItems": 2,
+        "prefixItems": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "integer"
+          }
+        ],
+        "type": "array"
+      },
+      "title": "Beams",
+      "type": "array"
+    },
+    "capacity": {
+      "additionalProperties": {
+        "exclusiveMinimum": 0,
+        "type": "integer"
+      },
+      "title": "Capacity",
+      "type": "object"
+    },
+    "clearance": {
+      "exclusiveMinimum": 0,
+      "title": "Clearance",
+      "type": "integer"
+    },
+    "coordinates": {
+      "const": "cartesian",
+      "default": "cartesian",
+      "title": "Coordinates",
+      "type": "string"
+    },
+    "description": {
+      "title": "Description",
+      "type": "string"
+    },
+    "distance": {
+      "const": "nm",
+      "title": "Distance",
+      "type": "string"
+    },
+    "durations": {
+      "additionalProperties": {
+        "exclusiveMinimum": 0,
+        "type": "integer"
+      },
+      "propertyNames": {
+        "enum": [
+          "rx",
+          "rz",
+          "cz",
+          "measure",
+          "barrier"
+        ]
+      },
+      "title": "Durations",
+      "type": "object"
+    },
+    "edges": {
+      "items": {
+        "$ref": "#/$defs/Edge"
+      },
+      "title": "Edges",
+      "type": "array"
+    },
+    "illumination": {
+      "const": "local",
+      "default": "local",
+      "title": "Illumination",
+      "type": "string"
+    },
+    "interaction": {
+      "exclusiveMinimum": 0,
+      "title": "Interaction",
+      "type": "integer"
+    },
+    "measurement": {
+      "const": "consume-and-hold",
+      "default": "consume-and-hold",
+      "title": "Measurement",
+      "type": "string"
+    },
+    "model": {
+      "enum": [
+        "discrete",
+        "geometric",
+        "lane",
+        "aod"
+      ],
+      "title": "Model",
+      "type": "string"
+    },
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "provenance": {
+      "enum": [
+        "synthetic",
+        "user-provided",
+        "literature"
+      ],
+      "title": "Provenance",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "spacing": {
+      "default": 1,
+      "exclusiveMinimum": 0,
+      "title": "Spacing",
+      "type": "integer"
+    },
+    "spectator": {
+      "exclusiveMinimum": 0,
+      "title": "Spectator",
+      "type": "integer"
+    },
+    "speed": {
+      "exclusiveMinimum": 0,
+      "title": "Speed",
+      "type": "integer"
+    },
+    "time": {
+      "const": "ns",
+      "title": "Time",
+      "type": "string"
+    },
+    "transfer": {
+      "default": 1,
+      "exclusiveMinimum": 0,
+      "title": "Transfer",
+      "type": "integer"
+    },
+    "traps": {
+      "additionalProperties": {
+        "$ref": "#/$defs/Trap"
+      },
+      "title": "Traps",
+      "type": "object"
+    },
+    "zones": {
+      "additionalProperties": {
+        "$ref": "#/$defs/Zone"
+      },
+      "title": "Zones",
+      "type": "object"
+    }
+  },
+  "required": [
+    "name",
+    "provenance",
+    "description",
+    "distance",
+    "time",
+    "model",
+    "zones",
+    "traps",
+    "edges",
+    "capacity",
+    "durations",
+    "clearance",
+    "interaction",
+    "spectator",
+    "speed"
+  ],
+  "title": "Hardware",
+  "type": "object"
+}

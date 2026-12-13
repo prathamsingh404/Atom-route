@@ -1,0 +1,192 @@
+{
+  "$defs": {
+    "JsonValue": {},
+    "Op": {
+      "additionalProperties": false,
+      "properties": {
+        "atoms": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Atoms",
+          "type": "array"
+        },
+        "bits": {
+          "default": [],
+          "items": {
+            "type": "integer"
+          },
+          "title": "Bits",
+          "type": "array"
+        },
+        "dst": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dst"
+        },
+        "duration": {
+          "exclusiveMinimum": 0,
+          "title": "Duration",
+          "type": "integer"
+        },
+        "gate": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Gate"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "anyOf": [
+            {
+              "enum": [
+                "rx",
+                "rz",
+                "cz",
+                "measure",
+                "barrier"
+              ],
+              "type": "string"
+            },
+            {
+              "enum": [
+                "move",
+                "wait",
+                "load",
+                "unload"
+              ],
+              "type": "string"
+            }
+          ],
+          "title": "Kind"
+        },
+        "params": {
+          "default": [],
+          "items": {
+            "type": "number"
+          },
+          "title": "Params",
+          "type": "array"
+        },
+        "src": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Src"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "start",
+        "duration",
+        "atoms"
+      ],
+      "title": "Op",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "architecture": {
+      "title": "Architecture",
+      "type": "string"
+    },
+    "circuit": {
+      "title": "Circuit",
+      "type": "string"
+    },
+    "config": {
+      "additionalProperties": {
+        "$ref": "#/$defs/JsonValue"
+      },
+      "default": {},
+      "title": "Config",
+      "type": "object"
+    },
+    "cost_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Cost Version",
+      "type": "integer"
+    },
+    "initial": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Initial",
+      "type": "array"
+    },
+    "mapping": {
+      "items": {
+        "type": "integer"
+      },
+      "title": "Mapping",
+      "type": "array"
+    },
+    "method": {
+      "title": "Method",
+      "type": "string"
+    },
+    "ops": {
+      "items": {
+        "$ref": "#/$defs/Op"
+      },
+      "title": "Ops",
+      "type": "array"
+    },
+    "producer": {
+      "default": "atomroute-0.1",
+      "title": "Producer",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "seed": {
+      "default": 0,
+      "title": "Seed",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "architecture",
+    "circuit",
+    "mapping",
+    "initial",
+    "method",
+    "ops"
+  ],
+  "title": "Schedule",
+  "type": "object"
+}
