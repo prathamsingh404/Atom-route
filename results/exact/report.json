@@ -1,0 +1,114 @@
+{
+  "architecture": "fcc1ccd29d4798166fe0bdaebe1328ef2a4c85386bc1fdf7a712084cf0fd9d28",
+  "circuit": "d32db7a3b79480043df4c6e7aa1e9e61aa6a9f1210a4fadb78e658dcb4d9005b",
+  "config": {
+    "horizon": 200,
+    "method": "exact",
+    "options": {
+      "cost": true,
+      "critical": true,
+      "fixed_order": false,
+      "grouping": true,
+      "lookahead": 2,
+      "parallel": true,
+      "placement": "interaction",
+      "reuse": true,
+      "selection": "greedy"
+    },
+    "seconds": 15,
+    "seed": 0
+  },
+  "final": {
+    "0": "s000",
+    "1": "s001"
+  },
+  "frontend_s": 0.028712700004689395,
+  "gates": 1,
+  "initial": [
+    "s000",
+    "s001"
+  ],
+  "issues": [],
+  "metrics": {
+    "atom_motion_ns": [
+      10,
+      10
+    ],
+    "atom_moves": [
+      2,
+      2
+    ],
+    "atom_um": [
+      20.0,
+      20.0
+    ],
+    "buffer_visits": 0,
+    "cz_stages": 1,
+    "distance_um": 40.0,
+    "factors": {
+      "coherence": 0.9998000199986667,
+      "gate": 0.99,
+      "spectator": 1.0,
+      "survival": 0.9960079893439915,
+      "transfer": 1.0
+    },
+    "gate_count": 1,
+    "idle_atom_ns": 20,
+    "interaction_utilization": 0.375,
+    "makespan_ns": 24,
+    "max_um": 20.0,
+    "mean_gates": 0.16666666666666666,
+    "mean_um": 20.0,
+    "movement_batches": 4,
+    "moves": 4,
+    "negative_log_score": 0.014250335853501451,
+    "peak_gates": 1,
+    "spectator_atom_ns": 0,
+    "synthetic_score": 0.985850719588305,
+    "transfers": 0,
+    "utilization": {
+      "barrier": 0.0,
+      "cz": 0.16666666666666666,
+      "measure": 0.0,
+      "move": 0.8333333333333334,
+      "rx": 0.0,
+      "rz": 0.0
+    },
+    "zone_transitions": 4
+  },
+  "planning_s": 0.035176900011720136,
+  "profile": "discrete",
+  "qubits": 2,
+  "schedule": "a0557f43c6cf60dcc7aab549bbdcfae3d568f4b2b12fc330e70ccc2156e47163",
+  "semantics": "NUMERICAL",
+  "solver": {
+    "bounds": {
+      "critical_ns": 4,
+      "cz_stages": 1,
+      "resource_ns": 4
+    },
+    "constraints": 112,
+    "gap": 0.0,
+    "gates": 1,
+    "horizon_ns": 200,
+    "log": "CpSolverResponse summary:\nstatus: OPTIMAL\nobjective: 24\nbest_bound: 24\nintegers: 38\nbooleans: 38\nconflicts: 0\nbranches: 85\npropagations: 136\ninteger_propagations: 407\nrestarts: 0\nlp_iterations: 2\nwalltime: 0.0225045\nusertime: 0.0225046\ndeterministic_time: 0.00039312\ngap_integral: 0\nsolution_fingerprint: 0xccffcc84ff3cbd63\n",
+    "lower_ns": 24.0,
+    "max_states": 4000,
+    "objective_ns": 24,
+    "qubits": 2,
+    "scope": "serial, fixed order, sequential storage, return home",
+    "seed": 0,
+    "solver_s": 0.0225045,
+    "states": 24,
+    "status": "OPTIMAL",
+    "time_limit_s": 15,
+    "variables": 87,
+    "version": "9.15.6755",
+    "wall_s": 0.03396270002122037,
+    "workers": 1
+  },
+  "source": "de6e81557b647e155b2737a87abea48cfb2580ffbd4b92995df3b7d3ad97b38f",
+  "status": "VALID",
+  "total_s": 0.08117089999723248,
+  "validation_s": 0.00047549998271279037
+}

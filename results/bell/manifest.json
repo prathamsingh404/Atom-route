@@ -1,0 +1,60 @@
+{
+  "architecture": "fcc1ccd29d4798166fe0bdaebe1328ef2a4c85386bc1fdf7a712084cf0fd9d28",
+  "circuit": "1198fd0fa4afbce65683d6a4a58ad867a38df7b619c7707f70beb2ee28519769",
+  "config": {
+    "horizon": 200,
+    "method": "baseline",
+    "options": {
+      "cost": true,
+      "critical": true,
+      "fixed_order": false,
+      "grouping": true,
+      "lookahead": 2,
+      "parallel": true,
+      "placement": "interaction",
+      "reuse": true,
+      "selection": "greedy"
+    },
+    "seconds": 15,
+    "seed": 0
+  },
+  "environment": {
+    "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "packages": {
+      "atomroute": "0.1.0",
+      "networkx": "3.6.1",
+      "numpy": "2.4.6",
+      "ortools": "9.15.6755",
+      "pydantic": "2.14.4",
+      "qiskit": "2.6.3",
+      "qiskit-qasm3-import": "0.6.0",
+      "scipy": "1.17.1"
+    },
+    "platform": "Windows-10-10.0.29716-SP0",
+    "python": "3.11.16 (main, Aug 25 2026, 13:59:19) [MSC v.1944 64 bit (AMD64)]",
+    "revision": "3187979f6f78e41c9f9e3dd6be79574aeb28772f",
+    "threads": 16,
+    "tracked_changes": false
+  },
+  "files": {
+    "architecture.json": "fce5c0caf4d90099a23ff1af9a8d123120bee32e1d137e32505a4672d77e583d",
+    "circuit.json": "80232013d7d23df0cc23a9d4e5aa44b28e5bbd86f6a308a22294fb4bc3ea2852",
+    "config.json": "ac4511cdde7d6b8d6113d3523562810b7af678c8a871b8a92081e45bc3f671e9",
+    "cost.json": "852af2a6800f8cb36a9e923560399e9f9868521636d79f975cf1b1a1a8ecad76",
+    "input.qasm": "ae0cd142574796138ef95bd28378ae0a56b611999e3e31369cdacefe51a7b825",
+    "layout.svg": "60c5b2550420862ac52ac813921333fe526d5155d2c9e5ffb399013e91837510",
+    "metrics.json": "d44e68a20bb6e265bdd2587008afae7a33c5d51e420717584c23b92d38f05dad",
+    "report.html": "a28a9b27ffb40c8c30718354bd0ce13783e9093bb3ca2c0395e4f939138b604f",
+    "report.json": "5e0c1fd84dbf06fdfc032a63fa738c17656866f63b1912af25a85d7255816511",
+    "schedule.json": "88b641ebfbf42d51d04415da89d047c8f036cec4faddaf63e660071e1ec8f882",
+    "timeline.svg": "d700d4e760c2a63b53f2c8dbd96395d960890ad3e455968ccf03b59d1b98ba76",
+    "validation.json": "989228d8c23bc4d8cdb35081acda809c9d99093670f2c40b441e3b49c2333dda"
+  },
+  "limitations": "Synthetic models. Unsigned SHA-256 inventory. External results have separate scope.",
+  "run": "bell",
+  "schedule": "43296526ead7db18f2ab529d7e52451762441062c49591c645d3cafa77b5ed38",
+  "schema_version": 1,
+  "solver_status": null,
+  "source": "ae0cd142574796138ef95bd28378ae0a56b611999e3e31369cdacefe51a7b825",
+  "status": "VALID"
+}

@@ -1,0 +1,47 @@
+{
+  "atom_motion_ns": [
+    10,
+    10
+  ],
+  "atom_moves": [
+    2,
+    2
+  ],
+  "atom_um": [
+    20.0,
+    20.0
+  ],
+  "buffer_visits": 0,
+  "cz_stages": 1,
+  "distance_um": 40.0,
+  "factors": {
+    "coherence": 0.9998000199986667,
+    "gate": 0.99,
+    "spectator": 1.0,
+    "survival": 0.9960079893439915,
+    "transfer": 1.0
+  },
+  "gate_count": 1,
+  "idle_atom_ns": 20,
+  "interaction_utilization": 0.375,
+  "makespan_ns": 24,
+  "max_um": 20.0,
+  "mean_gates": 0.16666666666666666,
+  "mean_um": 20.0,
+  "movement_batches": 4,
+  "moves": 4,
+  "negative_log_score": 0.014250335853501451,
+  "peak_gates": 1,
+  "spectator_atom_ns": 0,
+  "synthetic_score": 0.985850719588305,
+  "transfers": 0,
+  "utilization": {
+    "barrier": 0.0,
+    "cz": 0.16666666666666666,
+    "measure": 0.0,
+    "move": 0.8333333333333334,
+    "rx": 0.0,
+    "rz": 0.0
+  },
+  "zone_transitions": 4
+}

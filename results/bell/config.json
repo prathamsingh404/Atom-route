@@ -1,0 +1,17 @@
+{
+  "horizon": 200,
+  "method": "baseline",
+  "options": {
+    "cost": true,
+    "critical": true,
+    "fixed_order": false,
+    "grouping": true,
+    "lookahead": 2,
+    "parallel": true,
+    "placement": "interaction",
+    "reuse": true,
+    "selection": "greedy"
+  },
+  "seconds": 15,
+  "seed": 0
+}

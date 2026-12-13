@@ -1,0 +1,21 @@
+{
+  "basis": "rx,rz,cz / level 0 per instruction / no coupling map",
+  "bits": 0,
+  "frontend": "2.6.3",
+  "gates": [
+    {
+      "bits": [],
+      "id": 0,
+      "kind": "cz",
+      "origin": 0,
+      "params": [],
+      "pred": [],
+      "qubits": [
+        0,
+        1
+      ]
+    }
+  ],
+  "n": 2,
+  "phase": 0.0
+}

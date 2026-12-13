@@ -1,0 +1,106 @@
+{
+  "architecture": "fcc1ccd29d4798166fe0bdaebe1328ef2a4c85386bc1fdf7a712084cf0fd9d28",
+  "circuit": "d32db7a3b79480043df4c6e7aa1e9e61aa6a9f1210a4fadb78e658dcb4d9005b",
+  "config": {
+    "bounds": {
+      "critical_ns": 4,
+      "cz_stages": 1,
+      "resource_ns": 4
+    },
+    "gates": 1,
+    "horizon_ns": 200,
+    "max_states": 4000,
+    "qubits": 2,
+    "scope": "serial, fixed order, sequential storage, return home",
+    "seed": 0,
+    "time_limit_s": 15,
+    "version": "9.15.6755",
+    "workers": 1
+  },
+  "cost_version": 1,
+  "initial": [
+    "s000",
+    "s001"
+  ],
+  "mapping": [
+    0,
+    1
+  ],
+  "method": "exact",
+  "ops": [
+    {
+      "atoms": [
+        0
+      ],
+      "bits": [],
+      "dst": "i000",
+      "duration": 5,
+      "gate": null,
+      "id": "e0",
+      "kind": "move",
+      "params": [],
+      "src": "s000",
+      "start": 0
+    },
+    {
+      "atoms": [
+        1
+      ],
+      "bits": [],
+      "dst": "i001",
+      "duration": 5,
+      "gate": null,
+      "id": "e1",
+      "kind": "move",
+      "params": [],
+      "src": "s001",
+      "start": 5
+    },
+    {
+      "atoms": [
+        0,
+        1
+      ],
+      "bits": [],
+      "dst": null,
+      "duration": 4,
+      "gate": 0,
+      "id": "e2",
+      "kind": "cz",
+      "params": [],
+      "src": null,
+      "start": 10
+    },
+    {
+      "atoms": [
+        0
+      ],
+      "bits": [],
+      "dst": "s000",
+      "duration": 5,
+      "gate": null,
+      "id": "e3",
+      "kind": "move",
+      "params": [],
+      "src": "i000",
+      "start": 14
+    },
+    {
+      "atoms": [
+        1
+      ],
+      "bits": [],
+      "dst": "s001",
+      "duration": 5,
+      "gate": null,
+      "id": "e4",
+      "kind": "move",
+      "params": [],
+      "src": "i001",
+      "start": 19
+    }
+  ],
+  "producer": "atomroute-0.1",
+  "schema_version": 1,
+  "seed": 0
+}

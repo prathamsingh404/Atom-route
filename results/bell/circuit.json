@@ -1,0 +1,185 @@
+{
+  "basis": "rx,rz,cz / level 0 per instruction / no coupling map",
+  "bits": 2,
+  "frontend": "2.6.3",
+  "gates": [
+    {
+      "bits": [],
+      "id": 0,
+      "kind": "rz",
+      "origin": 0,
+      "params": [
+        -1.5707963267948966
+      ],
+      "pred": [],
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "bits": [],
+      "id": 1,
+      "kind": "rx",
+      "origin": 0,
+      "params": [
+        -1.5707963267948966
+      ],
+      "pred": [
+        0
+      ],
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "bits": [],
+      "id": 2,
+      "kind": "rz",
+      "origin": 0,
+      "params": [
+        -1.5707963267948966
+      ],
+      "pred": [
+        1
+      ],
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "bits": [],
+      "id": 3,
+      "kind": "rz",
+      "origin": 1,
+      "params": [
+        -1.5707963267948966
+      ],
+      "pred": [],
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "bits": [],
+      "id": 4,
+      "kind": "rx",
+      "origin": 1,
+      "params": [
+        -1.5707963267948966
+      ],
+      "pred": [
+        3
+      ],
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "bits": [],
+      "id": 5,
+      "kind": "rz",
+      "origin": 1,
+      "params": [
+        -1.5707963267948966
+      ],
+      "pred": [
+        4
+      ],
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "bits": [],
+      "id": 6,
+      "kind": "cz",
+      "origin": 1,
+      "params": [],
+      "pred": [
+        2,
+        5
+      ],
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "bits": [],
+      "id": 7,
+      "kind": "rz",
+      "origin": 1,
+      "params": [
+        -1.5707963267948966
+      ],
+      "pred": [
+        6
+      ],
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "bits": [],
+      "id": 8,
+      "kind": "rx",
+      "origin": 1,
+      "params": [
+        -1.5707963267948966
+      ],
+      "pred": [
+        7
+      ],
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "bits": [],
+      "id": 9,
+      "kind": "rz",
+      "origin": 1,
+      "params": [
+        -1.5707963267948966
+      ],
+      "pred": [
+        8
+      ],
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "bits": [
+        0
+      ],
+      "id": 10,
+      "kind": "measure",
+      "origin": 2,
+      "params": [],
+      "pred": [
+        6
+      ],
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "bits": [
+        1
+      ],
+      "id": 11,
+      "kind": "measure",
+      "origin": 3,
+      "params": [],
+      "pred": [
+        9
+      ],
+      "qubits": [
+        1
+      ]
+    }
+  ],
+  "n": 2,
+  "phase": 7.8539816339744775
+}

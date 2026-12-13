@@ -1,0 +1,105 @@
+{
+  "events": [
+    {
+      "active": [
+        "e0"
+      ],
+      "completed": [],
+      "held": {
+        "1": "s001"
+      },
+      "measured": [],
+      "ns": 0,
+      "resources": {
+        "move": [
+          "e0"
+        ]
+      }
+    },
+    {
+      "active": [
+        "e1"
+      ],
+      "completed": [],
+      "held": {
+        "0": "i000"
+      },
+      "measured": [],
+      "ns": 5,
+      "resources": {
+        "move": [
+          "e1"
+        ]
+      }
+    },
+    {
+      "active": [
+        "e2"
+      ],
+      "completed": [],
+      "held": {
+        "0": "i000",
+        "1": "i001"
+      },
+      "measured": [],
+      "ns": 10,
+      "resources": {
+        "cz": [
+          "e2"
+        ]
+      }
+    },
+    {
+      "active": [
+        "e3"
+      ],
+      "completed": [
+        0
+      ],
+      "held": {
+        "1": "i001"
+      },
+      "measured": [],
+      "ns": 14,
+      "resources": {
+        "move": [
+          "e3"
+        ]
+      }
+    },
+    {
+      "active": [
+        "e4"
+      ],
+      "completed": [
+        0
+      ],
+      "held": {
+        "0": "s000"
+      },
+      "measured": [],
+      "ns": 19,
+      "resources": {
+        "move": [
+          "e4"
+        ]
+      }
+    },
+    {
+      "active": [],
+      "completed": [
+        0
+      ],
+      "held": {
+        "0": "s000",
+        "1": "s001"
+      },
+      "measured": [],
+      "ns": 24,
+      "resources": {}
+    }
+  ],
+  "issues": [],
+  "profile": "discrete",
+  "status": "VALID"
+}

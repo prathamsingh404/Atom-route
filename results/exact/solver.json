@@ -1,0 +1,26 @@
+{
+  "bounds": {
+    "critical_ns": 4,
+    "cz_stages": 1,
+    "resource_ns": 4
+  },
+  "constraints": 112,
+  "gap": 0.0,
+  "gates": 1,
+  "horizon_ns": 200,
+  "log": "CpSolverResponse summary:\nstatus: OPTIMAL\nobjective: 24\nbest_bound: 24\nintegers: 38\nbooleans: 38\nconflicts: 0\nbranches: 85\npropagations: 136\ninteger_propagations: 407\nrestarts: 0\nlp_iterations: 2\nwalltime: 0.0225045\nusertime: 0.0225046\ndeterministic_time: 0.00039312\ngap_integral: 0\nsolution_fingerprint: 0xccffcc84ff3cbd63\n",
+  "lower_ns": 24.0,
+  "max_states": 4000,
+  "objective_ns": 24,
+  "qubits": 2,
+  "scope": "serial, fixed order, sequential storage, return home",
+  "seed": 0,
+  "solver_s": 0.0225045,
+  "states": 24,
+  "status": "OPTIMAL",
+  "time_limit_s": 15,
+  "variables": 87,
+  "version": "9.15.6755",
+  "wall_s": 0.03396270002122037,
+  "workers": 1
+}
