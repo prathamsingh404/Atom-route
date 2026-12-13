@@ -52,3 +52,7 @@ aod.py, compiler, hardware, validation, test_aod and regenerated hash bindings. 
 ## 9 · Diagnostic repair
 
 repair.py and tests. Twenty tests passed. Bell crossing at 11 ns failed eight proposals including delay because a later source was inconsistent. Exchanging destinations succeeded, moves to i000 and i001 at 8, unchanged span. Missing gate remained unresolved. Restored AOD transfer and split a mover conflict. All selected proposals get complete replay. This is bounded first-fault repair with suffix retiming, no exact repair. Proceed to metrics.
+
+## 10 · Scoring and optimization
+
+metrics, optimize, Bell metrics and tests. Twenty-one tests passed. Inspected gate, transfer, survival, idle and spectator factors on Bell. Idle 38 atom-ns, movement 20 atom-ns, four moves. Null log cost represents zero success. Search compares valid candidates with identical hashes and cost model. Bounded configuration search, no global claim. Complete for synthetic scoring. Proceed to external compilation.
