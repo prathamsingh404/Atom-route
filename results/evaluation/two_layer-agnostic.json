@@ -1,0 +1,1294 @@
+{
+  "arch_sha256": "1f9d72ed16b964536615e6dcfe3675ac2ff435dc2dec2ca3f9cbd9b4fdb98066",
+  "circuit": "080ead80fb5697bfcbdfbcddad27f9e54f94f1b03fa9a6bf61f5ea6ab12f3a16",
+  "compile_s": 0.012295299995457754,
+  "imported": {
+    "blocks": [
+      {
+        "kind": "load",
+        "values": [
+          "atom0",
+          "atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(1.000, 58.000) atom0",
+          "(4.000, 58.000) atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 102.000) atom0",
+          "(40.000, 102.000) atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 107.000) atom0",
+          "(37.000, 107.000) atom1"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom0",
+          "atom1"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom2",
+          "atom3"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(7.000, 58.000) atom2",
+          "(10.000, 58.000) atom3"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 92.000) atom2",
+          "(40.000, 92.000) atom3"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 97.000) atom2",
+          "(37.000, 97.000) atom3"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom2",
+          "atom3"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom4",
+          "atom5",
+          "atom6",
+          "atom7",
+          "atom16",
+          "atom17"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(13.000, 58.000) atom4",
+          "(16.000, 58.000) atom5",
+          "(19.000, 58.000) atom6",
+          "(22.000, 58.000) atom7",
+          "(49.000, 58.000) atom16",
+          "(52.000, 58.000) atom17"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 82.000) atom4",
+          "(40.000, 82.000) atom5",
+          "(44.000, 82.000) atom6",
+          "(52.000, 82.000) atom7",
+          "(56.000, 82.000) atom16",
+          "(64.000, 82.000) atom17"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 87.000) atom4",
+          "(37.000, 87.000) atom5",
+          "(47.000, 87.000) atom6",
+          "(49.000, 87.000) atom7",
+          "(59.000, 87.000) atom16",
+          "(61.000, 87.000) atom17"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom4",
+          "atom5",
+          "atom6",
+          "atom7",
+          "atom16",
+          "atom17"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom8",
+          "atom9",
+          "atom12",
+          "atom13",
+          "atom18",
+          "atom19",
+          "atom22",
+          "atom23",
+          "atom26",
+          "atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(25.000, 58.000) atom8",
+          "(28.000, 58.000) atom9",
+          "(37.000, 58.000) atom12",
+          "(40.000, 58.000) atom13",
+          "(55.000, 58.000) atom18",
+          "(58.000, 58.000) atom19",
+          "(67.000, 58.000) atom22",
+          "(70.000, 58.000) atom23",
+          "(79.000, 58.000) atom26",
+          "(82.000, 58.000) atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 72.000) atom8",
+          "(40.000, 72.000) atom9",
+          "(44.000, 72.000) atom12",
+          "(52.000, 72.000) atom13",
+          "(56.000, 72.000) atom18",
+          "(64.000, 72.000) atom19",
+          "(68.000, 72.000) atom22",
+          "(76.000, 72.000) atom23",
+          "(80.000, 72.000) atom26",
+          "(88.000, 72.000) atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 77.000) atom8",
+          "(37.000, 77.000) atom9",
+          "(47.000, 77.000) atom12",
+          "(49.000, 77.000) atom13",
+          "(59.000, 77.000) atom18",
+          "(61.000, 77.000) atom19",
+          "(71.000, 77.000) atom22",
+          "(73.000, 77.000) atom23",
+          "(83.000, 77.000) atom26",
+          "(85.000, 77.000) atom27"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom8",
+          "atom9",
+          "atom12",
+          "atom13",
+          "atom18",
+          "atom19",
+          "atom22",
+          "atom23",
+          "atom26",
+          "atom27"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom10",
+          "atom11",
+          "atom14",
+          "atom15",
+          "atom20",
+          "atom21",
+          "atom24",
+          "atom25",
+          "atom28",
+          "atom29",
+          "atom30",
+          "atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(31.000, 58.000) atom10",
+          "(34.000, 58.000) atom11",
+          "(43.000, 58.000) atom14",
+          "(46.000, 58.000) atom15",
+          "(61.000, 58.000) atom20",
+          "(64.000, 58.000) atom21",
+          "(73.000, 58.000) atom24",
+          "(76.000, 58.000) atom25",
+          "(85.000, 58.000) atom28",
+          "(88.000, 58.000) atom29",
+          "(91.000, 58.000) atom30",
+          "(94.000, 58.000) atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom10",
+          "(40.000, 62.000) atom11",
+          "(44.000, 62.000) atom14",
+          "(52.000, 62.000) atom15",
+          "(56.000, 62.000) atom20",
+          "(64.000, 62.000) atom21",
+          "(68.000, 62.000) atom24",
+          "(76.000, 62.000) atom25",
+          "(80.000, 62.000) atom28",
+          "(88.000, 62.000) atom29",
+          "(92.000, 62.000) atom30",
+          "(100.000, 62.000) atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom10",
+          "(37.000, 67.000) atom11",
+          "(47.000, 67.000) atom14",
+          "(49.000, 67.000) atom15",
+          "(59.000, 67.000) atom20",
+          "(61.000, 67.000) atom21",
+          "(71.000, 67.000) atom24",
+          "(73.000, 67.000) atom25",
+          "(83.000, 67.000) atom28",
+          "(85.000, 67.000) atom29",
+          "(95.000, 67.000) atom30",
+          "(97.000, 67.000) atom31"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom10",
+          "atom11",
+          "atom14",
+          "atom15",
+          "atom20",
+          "atom21",
+          "atom24",
+          "atom25",
+          "atom28",
+          "atom29",
+          "atom30",
+          "atom31"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 102.000) atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(31.000, 58.000) atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(30.000, 57.000) atom1"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom1"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom3"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 92.000) atom3"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(43.000, 58.000) atom3"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(42.000, 57.000) atom3"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom3"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom5",
+          "atom7",
+          "atom17"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 82.000) atom5",
+          "(52.000, 82.000) atom7",
+          "(64.000, 82.000) atom17"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(34.000, 58.000) atom5",
+          "(46.000, 58.000) atom7",
+          "(58.000, 58.000) atom17"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(33.000, 57.000) atom5",
+          "(45.000, 57.000) atom7",
+          "(57.000, 57.000) atom17"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom5",
+          "atom7",
+          "atom17"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom9",
+          "atom13",
+          "atom19",
+          "atom23",
+          "atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 72.000) atom9",
+          "(52.000, 72.000) atom13",
+          "(64.000, 72.000) atom19",
+          "(76.000, 72.000) atom23",
+          "(88.000, 72.000) atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 58.000) atom9",
+          "(52.000, 58.000) atom13",
+          "(64.000, 58.000) atom19",
+          "(76.000, 58.000) atom23",
+          "(88.000, 58.000) atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(39.000, 57.000) atom9",
+          "(51.000, 57.000) atom13",
+          "(63.000, 57.000) atom19",
+          "(75.000, 57.000) atom23",
+          "(87.000, 57.000) atom27"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom9",
+          "atom13",
+          "atom19",
+          "atom23",
+          "atom27"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom11",
+          "atom15",
+          "atom21",
+          "atom25",
+          "atom29",
+          "atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom11",
+          "(52.000, 62.000) atom15",
+          "(64.000, 62.000) atom21",
+          "(76.000, 62.000) atom25",
+          "(88.000, 62.000) atom29",
+          "(100.000, 62.000) atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 58.000) atom11",
+          "(49.000, 58.000) atom15",
+          "(61.000, 58.000) atom21",
+          "(73.000, 58.000) atom25",
+          "(85.000, 58.000) atom29",
+          "(97.000, 58.000) atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(36.000, 57.000) atom11",
+          "(48.000, 57.000) atom15",
+          "(60.000, 57.000) atom21",
+          "(72.000, 57.000) atom25",
+          "(84.000, 57.000) atom29",
+          "(96.000, 57.000) atom31"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom11",
+          "atom15",
+          "atom21",
+          "atom25",
+          "atom29",
+          "atom31"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(97.000, 58.000) atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 102.000) atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 107.000) atom31"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom31"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(31.000, 58.000) atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 92.000) atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 97.000) atom1"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom1"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom3",
+          "atom5",
+          "atom15"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(43.000, 58.000) atom3",
+          "(34.000, 58.000) atom5",
+          "(49.000, 58.000) atom15"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 82.000) atom3",
+          "(31.000, 82.000) atom5",
+          "(64.000, 82.000) atom15"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 87.000) atom3",
+          "(31.000, 87.000) atom5",
+          "(61.000, 87.000) atom15"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom3",
+          "atom15"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(31.000, 82.000) atom5"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(52.000, 82.000) atom5"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(49.000, 87.000) atom5"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom5"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom7",
+          "atom11",
+          "atom17",
+          "atom21",
+          "atom25"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(46.000, 58.000) atom7",
+          "(37.000, 58.000) atom11",
+          "(58.000, 58.000) atom17",
+          "(61.000, 58.000) atom21",
+          "(73.000, 58.000) atom25"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 72.000) atom7",
+          "(31.000, 72.000) atom11",
+          "(64.000, 72.000) atom17",
+          "(76.000, 72.000) atom21",
+          "(88.000, 72.000) atom25"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 77.000) atom7",
+          "(31.000, 77.000) atom11",
+          "(61.000, 77.000) atom17",
+          "(73.000, 77.000) atom21",
+          "(85.000, 77.000) atom25"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom7",
+          "atom17",
+          "atom21",
+          "atom25"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(31.000, 72.000) atom11"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(52.000, 72.000) atom11"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(49.000, 77.000) atom11"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom11"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom9",
+          "atom13",
+          "atom19",
+          "atom23",
+          "atom29"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 58.000) atom9",
+          "(52.000, 58.000) atom13",
+          "(64.000, 58.000) atom19",
+          "(76.000, 58.000) atom23",
+          "(85.000, 58.000) atom29"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom9",
+          "(52.000, 62.000) atom13",
+          "(64.000, 62.000) atom19",
+          "(76.000, 62.000) atom23",
+          "(100.000, 62.000) atom29"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom9",
+          "(49.000, 67.000) atom13",
+          "(61.000, 67.000) atom19",
+          "(73.000, 67.000) atom23",
+          "(97.000, 67.000) atom29"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom9",
+          "atom13",
+          "atom19",
+          "atom23",
+          "atom29"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(88.000, 58.000) atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(88.000, 62.000) atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(85.000, 67.000) atom27"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom27"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 102.000) atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 55.000) atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(39.000, 54.000) atom31"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom31"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 92.000) atom1"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom0"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 102.000) atom0"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(22.000, 58.000) atom0",
+          "(37.000, 55.000) atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(21.000, 57.000) atom0"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom0"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(36.000, 54.000) atom1"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom1"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom5",
+          "atom6",
+          "atom15",
+          "atom16"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(52.000, 82.000) atom5",
+          "(44.000, 82.000) atom6",
+          "(64.000, 82.000) atom15",
+          "(56.000, 82.000) atom16"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom2"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 92.000) atom2"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(25.000, 58.000) atom2",
+          "(52.000, 55.000) atom5",
+          "(49.000, 55.000) atom6",
+          "(64.000, 55.000) atom15",
+          "(61.000, 55.000) atom16"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(51.000, 54.000) atom5",
+          "(48.000, 54.000) atom6",
+          "(63.000, 54.000) atom15",
+          "(60.000, 54.000) atom16"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom5",
+          "atom6",
+          "atom15",
+          "atom16"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(24.000, 57.000) atom2"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom2"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom3",
+          "atom4"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 82.000) atom3",
+          "(32.000, 82.000) atom4"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(43.000, 58.000) atom3",
+          "(28.000, 58.000) atom4"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(42.000, 57.000) atom3",
+          "(27.000, 57.000) atom4"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom3",
+          "atom4"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom7",
+          "atom8",
+          "atom11",
+          "atom12",
+          "atom17",
+          "atom18",
+          "atom21",
+          "atom22",
+          "atom25",
+          "atom26"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 72.000) atom7",
+          "(32.000, 72.000) atom8",
+          "(52.000, 72.000) atom11",
+          "(44.000, 72.000) atom12",
+          "(64.000, 72.000) atom17",
+          "(56.000, 72.000) atom18",
+          "(76.000, 72.000) atom21",
+          "(68.000, 72.000) atom22",
+          "(88.000, 72.000) atom25",
+          "(80.000, 72.000) atom26"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 58.000) atom7",
+          "(31.000, 58.000) atom8",
+          "(55.000, 58.000) atom11",
+          "(46.000, 58.000) atom12",
+          "(67.000, 58.000) atom17",
+          "(58.000, 58.000) atom18",
+          "(79.000, 58.000) atom21",
+          "(70.000, 58.000) atom22",
+          "(91.000, 58.000) atom25",
+          "(82.000, 58.000) atom26"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(39.000, 57.000) atom7",
+          "(30.000, 57.000) atom8",
+          "(54.000, 57.000) atom11",
+          "(45.000, 57.000) atom12",
+          "(66.000, 57.000) atom17",
+          "(57.000, 57.000) atom18",
+          "(78.000, 57.000) atom21",
+          "(69.000, 57.000) atom22",
+          "(90.000, 57.000) atom25",
+          "(81.000, 57.000) atom26"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom7",
+          "atom8",
+          "atom11",
+          "atom12",
+          "atom17",
+          "atom18",
+          "atom21",
+          "atom22",
+          "atom25",
+          "atom26"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom9",
+          "atom10",
+          "atom13",
+          "atom14",
+          "atom19",
+          "atom20",
+          "atom23",
+          "atom24",
+          "atom27",
+          "atom28",
+          "atom29",
+          "atom30"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom9",
+          "(32.000, 62.000) atom10",
+          "(52.000, 62.000) atom13",
+          "(44.000, 62.000) atom14",
+          "(64.000, 62.000) atom19",
+          "(56.000, 62.000) atom20",
+          "(76.000, 62.000) atom23",
+          "(68.000, 62.000) atom24",
+          "(88.000, 62.000) atom27",
+          "(80.000, 62.000) atom28",
+          "(100.000, 62.000) atom29",
+          "(92.000, 62.000) atom30"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 58.000) atom9",
+          "(34.000, 58.000) atom10",
+          "(52.000, 58.000) atom13",
+          "(49.000, 58.000) atom14",
+          "(64.000, 58.000) atom19",
+          "(61.000, 58.000) atom20",
+          "(76.000, 58.000) atom23",
+          "(73.000, 58.000) atom24",
+          "(88.000, 58.000) atom27",
+          "(85.000, 58.000) atom28",
+          "(97.000, 58.000) atom29",
+          "(94.000, 58.000) atom30"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(36.000, 57.000) atom9",
+          "(33.000, 57.000) atom10",
+          "(51.000, 57.000) atom13",
+          "(48.000, 57.000) atom14",
+          "(63.000, 57.000) atom19",
+          "(60.000, 57.000) atom20",
+          "(75.000, 57.000) atom23",
+          "(72.000, 57.000) atom24",
+          "(87.000, 57.000) atom27",
+          "(84.000, 57.000) atom28",
+          "(96.000, 57.000) atom29",
+          "(93.000, 57.000) atom30"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom9",
+          "atom10",
+          "atom13",
+          "atom14",
+          "atom19",
+          "atom20",
+          "atom23",
+          "atom24",
+          "atom27",
+          "atom28",
+          "atom29",
+          "atom30"
+        ]
+      }
+    ],
+    "checks": "CZ multiset, load/store, endpoint uniqueness. No timing, continuous or beam certification.",
+    "cz_stages": 2,
+    "distance_um": 2449.603390773702,
+    "interactions": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          30,
+          31
+        ]
+      ],
+      [
+        [
+          0,
+          31
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          29,
+          30
+        ]
+      ]
+    ],
+    "segments": 294,
+    "status": "PARTIAL",
+    "transfers": 192
+  },
+  "mode": "agnostic",
+  "naviz": "atom (0.000, 57.000) atom0\natom (3.000, 57.000) atom1\natom (6.000, 57.000) atom2\natom (9.000, 57.000) atom3\natom (12.000, 57.000) atom4\natom (15.000, 57.000) atom5\natom (18.000, 57.000) atom6\natom (21.000, 57.000) atom7\natom (24.000, 57.000) atom8\natom (27.000, 57.000) atom9\natom (30.000, 57.000) atom10\natom (33.000, 57.000) atom11\natom (36.000, 57.000) atom12\natom (39.000, 57.000) atom13\natom (42.000, 57.000) atom14\natom (45.000, 57.000) atom15\natom (48.000, 57.000) atom16\natom (51.000, 57.000) atom17\natom (54.000, 57.000) atom18\natom (57.000, 57.000) atom19\natom (60.000, 57.000) atom20\natom (63.000, 57.000) atom21\natom (66.000, 57.000) atom22\natom (69.000, 57.000) atom23\natom (72.000, 57.000) atom24\natom (75.000, 57.000) atom25\natom (78.000, 57.000) atom26\natom (81.000, 57.000) atom27\natom (84.000, 57.000) atom28\natom (87.000, 57.000) atom29\natom (90.000, 57.000) atom30\natom (93.000, 57.000) atom31\n@+ load [\n    atom0\n    atom1\n]\n@+ move [\n    (1.000, 58.000) atom0\n    (4.000, 58.000) atom1\n]\n@+ move [\n    (32.000, 102.000) atom0\n    (40.000, 102.000) atom1\n]\n@+ move [\n    (35.000, 107.000) atom0\n    (37.000, 107.000) atom1\n]\n@+ store [\n    atom0\n    atom1\n]\n@+ load [\n    atom2\n    atom3\n]\n@+ move [\n    (7.000, 58.000) atom2\n    (10.000, 58.000) atom3\n]\n@+ move [\n    (32.000, 92.000) atom2\n    (40.000, 92.000) atom3\n]\n@+ move [\n    (35.000, 97.000) atom2\n    (37.000, 97.000) atom3\n]\n@+ store [\n    atom2\n    atom3\n]\n@+ load [\n    atom4\n    atom5\n    atom6\n    atom7\n    atom16\n    atom17\n]\n@+ move [\n    (13.000, 58.000) atom4\n    (16.000, 58.000) atom5\n    (19.000, 58.000) atom6\n    (22.000, 58.000) atom7\n    (49.000, 58.000) atom16\n    (52.000, 58.000) atom17\n]\n@+ move [\n    (32.000, 82.000) atom4\n    (40.000, 82.000) atom5\n    (44.000, 82.000) atom6\n    (52.000, 82.000) atom7\n    (56.000, 82.000) atom16\n    (64.000, 82.000) atom17\n]\n@+ move [\n    (35.000, 87.000) atom4\n    (37.000, 87.000) atom5\n    (47.000, 87.000) atom6\n    (49.000, 87.000) atom7\n    (59.000, 87.000) atom16\n    (61.000, 87.000) atom17\n]\n@+ store [\n    atom4\n    atom5\n    atom6\n    atom7\n    atom16\n    atom17\n]\n@+ load [\n    atom8\n    atom9\n    atom12\n    atom13\n    atom18\n    atom19\n    atom22\n    atom23\n    atom26\n    atom27\n]\n@+ move [\n    (25.000, 58.000) atom8\n    (28.000, 58.000) atom9\n    (37.000, 58.000) atom12\n    (40.000, 58.000) atom13\n    (55.000, 58.000) atom18\n    (58.000, 58.000) atom19\n    (67.000, 58.000) atom22\n    (70.000, 58.000) atom23\n    (79.000, 58.000) atom26\n    (82.000, 58.000) atom27\n]\n@+ move [\n    (32.000, 72.000) atom8\n    (40.000, 72.000) atom9\n    (44.000, 72.000) atom12\n    (52.000, 72.000) atom13\n    (56.000, 72.000) atom18\n    (64.000, 72.000) atom19\n    (68.000, 72.000) atom22\n    (76.000, 72.000) atom23\n    (80.000, 72.000) atom26\n    (88.000, 72.000) atom27\n]\n@+ move [\n    (35.000, 77.000) atom8\n    (37.000, 77.000) atom9\n    (47.000, 77.000) atom12\n    (49.000, 77.000) atom13\n    (59.000, 77.000) atom18\n    (61.000, 77.000) atom19\n    (71.000, 77.000) atom22\n    (73.000, 77.000) atom23\n    (83.000, 77.000) atom26\n    (85.000, 77.000) atom27\n]\n@+ store [\n    atom8\n    atom9\n    atom12\n    atom13\n    atom18\n    atom19\n    atom22\n    atom23\n    atom26\n    atom27\n]\n@+ load [\n    atom10\n    atom11\n    atom14\n    atom15\n    atom20\n    atom21\n    atom24\n    atom25\n    atom28\n    atom29\n    atom30\n    atom31\n]\n@+ move [\n    (31.000, 58.000) atom10\n    (34.000, 58.000) atom11\n    (43.000, 58.000) atom14\n    (46.000, 58.000) atom15\n    (61.000, 58.000) atom20\n    (64.000, 58.000) atom21\n    (73.000, 58.000) atom24\n    (76.000, 58.000) atom25\n    (85.000, 58.000) atom28\n    (88.000, 58.000) atom29\n    (91.000, 58.000) atom30\n    (94.000, 58.000) atom31\n]\n@+ move [\n    (32.000, 62.000) atom10\n    (40.000, 62.000) atom11\n    (44.000, 62.000) atom14\n    (52.000, 62.000) atom15\n    (56.000, 62.000) atom20\n    (64.000, 62.000) atom21\n    (68.000, 62.000) atom24\n    (76.000, 62.000) atom25\n    (80.000, 62.000) atom28\n    (88.000, 62.000) atom29\n    (92.000, 62.000) atom30\n    (100.000, 62.000) atom31\n]\n@+ move [\n    (35.000, 67.000) atom10\n    (37.000, 67.000) atom11\n    (47.000, 67.000) atom14\n    (49.000, 67.000) atom15\n    (59.000, 67.000) atom20\n    (61.000, 67.000) atom21\n    (71.000, 67.000) atom24\n    (73.000, 67.000) atom25\n    (83.000, 67.000) atom28\n    (85.000, 67.000) atom29\n    (95.000, 67.000) atom30\n    (97.000, 67.000) atom31\n]\n@+ store [\n    atom10\n    atom11\n    atom14\n    atom15\n    atom20\n    atom21\n    atom24\n    atom25\n    atom28\n    atom29\n    atom30\n    atom31\n]\n@+ cz zone_cz0\n@+ load atom1\n@+ move (40.000, 102.000) atom1\n@+ move (31.000, 58.000) atom1\n@+ move (30.000, 57.000) atom1\n@+ store atom1\n@+ load atom3\n@+ move (40.000, 92.000) atom3\n@+ move (43.000, 58.000) atom3\n@+ move (42.000, 57.000) atom3\n@+ store atom3\n@+ load [\n    atom5\n    atom7\n    atom17\n]\n@+ move [\n    (40.000, 82.000) atom5\n    (52.000, 82.000) atom7\n    (64.000, 82.000) atom17\n]\n@+ move [\n    (34.000, 58.000) atom5\n    (46.000, 58.000) atom7\n    (58.000, 58.000) atom17\n]\n@+ move [\n    (33.000, 57.000) atom5\n    (45.000, 57.000) atom7\n    (57.000, 57.000) atom17\n]\n@+ store [\n    atom5\n    atom7\n    atom17\n]\n@+ load [\n    atom9\n    atom13\n    atom19\n    atom23\n    atom27\n]\n@+ move [\n    (40.000, 72.000) atom9\n    (52.000, 72.000) atom13\n    (64.000, 72.000) atom19\n    (76.000, 72.000) atom23\n    (88.000, 72.000) atom27\n]\n@+ move [\n    (40.000, 58.000) atom9\n    (52.000, 58.000) atom13\n    (64.000, 58.000) atom19\n    (76.000, 58.000) atom23\n    (88.000, 58.000) atom27\n]\n@+ move [\n    (39.000, 57.000) atom9\n    (51.000, 57.000) atom13\n    (63.000, 57.000) atom19\n    (75.000, 57.000) atom23\n    (87.000, 57.000) atom27\n]\n@+ store [\n    atom9\n    atom13\n    atom19\n    atom23\n    atom27\n]\n@+ load [\n    atom11\n    atom15\n    atom21\n    atom25\n    atom29\n    atom31\n]\n@+ move [\n    (40.000, 62.000) atom11\n    (52.000, 62.000) atom15\n    (64.000, 62.000) atom21\n    (76.000, 62.000) atom25\n    (88.000, 62.000) atom29\n    (100.000, 62.000) atom31\n]\n@+ move [\n    (37.000, 58.000) atom11\n    (49.000, 58.000) atom15\n    (61.000, 58.000) atom21\n    (73.000, 58.000) atom25\n    (85.000, 58.000) atom29\n    (97.000, 58.000) atom31\n]\n@+ move [\n    (36.000, 57.000) atom11\n    (48.000, 57.000) atom15\n    (60.000, 57.000) atom21\n    (72.000, 57.000) atom25\n    (84.000, 57.000) atom29\n    (96.000, 57.000) atom31\n]\n@+ store [\n    atom11\n    atom15\n    atom21\n    atom25\n    atom29\n    atom31\n]\n@+ load atom31\n@+ move (97.000, 58.000) atom31\n@+ move (40.000, 102.000) atom31\n@+ move (37.000, 107.000) atom31\n@+ store atom31\n@+ load atom1\n@+ move (31.000, 58.000) atom1\n@+ move (40.000, 92.000) atom1\n@+ move (37.000, 97.000) atom1\n@+ store atom1\n@+ load [\n    atom3\n    atom5\n    atom15\n]\n@+ move [\n    (43.000, 58.000) atom3\n    (34.000, 58.000) atom5\n    (49.000, 58.000) atom15\n]\n@+ move [\n    (40.000, 82.000) atom3\n    (31.000, 82.000) atom5\n    (64.000, 82.000) atom15\n]\n@+ move [\n    (37.000, 87.000) atom3\n    (31.000, 87.000) atom5\n    (61.000, 87.000) atom15\n]\n@+ store [\n    atom3\n    atom15\n]\n@+ move (31.000, 82.000) atom5\n@+ move (52.000, 82.000) atom5\n@+ move (49.000, 87.000) atom5\n@+ store atom5\n@+ load [\n    atom7\n    atom11\n    atom17\n    atom21\n    atom25\n]\n@+ move [\n    (46.000, 58.000) atom7\n    (37.000, 58.000) atom11\n    (58.000, 58.000) atom17\n    (61.000, 58.000) atom21\n    (73.000, 58.000) atom25\n]\n@+ move [\n    (40.000, 72.000) atom7\n    (31.000, 72.000) atom11\n    (64.000, 72.000) atom17\n    (76.000, 72.000) atom21\n    (88.000, 72.000) atom25\n]\n@+ move [\n    (37.000, 77.000) atom7\n    (31.000, 77.000) atom11\n    (61.000, 77.000) atom17\n    (73.000, 77.000) atom21\n    (85.000, 77.000) atom25\n]\n@+ store [\n    atom7\n    atom17\n    atom21\n    atom25\n]\n@+ move (31.000, 72.000) atom11\n@+ move (52.000, 72.000) atom11\n@+ move (49.000, 77.000) atom11\n@+ store atom11\n@+ load [\n    atom9\n    atom13\n    atom19\n    atom23\n    atom29\n]\n@+ move [\n    (40.000, 58.000) atom9\n    (52.000, 58.000) atom13\n    (64.000, 58.000) atom19\n    (76.000, 58.000) atom23\n    (85.000, 58.000) atom29\n]\n@+ move [\n    (40.000, 62.000) atom9\n    (52.000, 62.000) atom13\n    (64.000, 62.000) atom19\n    (76.000, 62.000) atom23\n    (100.000, 62.000) atom29\n]\n@+ move [\n    (37.000, 67.000) atom9\n    (49.000, 67.000) atom13\n    (61.000, 67.000) atom19\n    (73.000, 67.000) atom23\n    (97.000, 67.000) atom29\n]\n@+ store [\n    atom9\n    atom13\n    atom19\n    atom23\n    atom29\n]\n@+ load atom27\n@+ move (88.000, 58.000) atom27\n@+ move (88.000, 62.000) atom27\n@+ move (85.000, 67.000) atom27\n@+ store atom27\n@+ cz zone_cz0\n@+ load atom31\n@+ move (40.000, 102.000) atom31\n@+ move (40.000, 55.000) atom31\n@+ move (39.000, 54.000) atom31\n@+ store atom31\n@+ load atom1\n@+ move (40.000, 92.000) atom1\n@+ load atom0\n@+ move (32.000, 102.000) atom0\n@+ move [\n    (22.000, 58.000) atom0\n    (37.000, 55.000) atom1\n]\n@+ move (21.000, 57.000) atom0\n@+ store atom0\n@+ move (36.000, 54.000) atom1\n@+ store atom1\n@+ load [\n    atom5\n    atom6\n    atom15\n    atom16\n]\n@+ move [\n    (52.000, 82.000) atom5\n    (44.000, 82.000) atom6\n    (64.000, 82.000) atom15\n    (56.000, 82.000) atom16\n]\n@+ load atom2\n@+ move (32.000, 92.000) atom2\n@+ move [\n    (25.000, 58.000) atom2\n    (52.000, 55.000) atom5\n    (49.000, 55.000) atom6\n    (64.000, 55.000) atom15\n    (61.000, 55.000) atom16\n]\n@+ move [\n    (51.000, 54.000) atom5\n    (48.000, 54.000) atom6\n    (63.000, 54.000) atom15\n    (60.000, 54.000) atom16\n]\n@+ store [\n    atom5\n    atom6\n    atom15\n    atom16\n]\n@+ move (24.000, 57.000) atom2\n@+ store atom2\n@+ load [\n    atom3\n    atom4\n]\n@+ move [\n    (40.000, 82.000) atom3\n    (32.000, 82.000) atom4\n]\n@+ move [\n    (43.000, 58.000) atom3\n    (28.000, 58.000) atom4\n]\n@+ move [\n    (42.000, 57.000) atom3\n    (27.000, 57.000) atom4\n]\n@+ store [\n    atom3\n    atom4\n]\n@+ load [\n    atom7\n    atom8\n    atom11\n    atom12\n    atom17\n    atom18\n    atom21\n    atom22\n    atom25\n    atom26\n]\n@+ move [\n    (40.000, 72.000) atom7\n    (32.000, 72.000) atom8\n    (52.000, 72.000) atom11\n    (44.000, 72.000) atom12\n    (64.000, 72.000) atom17\n    (56.000, 72.000) atom18\n    (76.000, 72.000) atom21\n    (68.000, 72.000) atom22\n    (88.000, 72.000) atom25\n    (80.000, 72.000) atom26\n]\n@+ move [\n    (40.000, 58.000) atom7\n    (31.000, 58.000) atom8\n    (55.000, 58.000) atom11\n    (46.000, 58.000) atom12\n    (67.000, 58.000) atom17\n    (58.000, 58.000) atom18\n    (79.000, 58.000) atom21\n    (70.000, 58.000) atom22\n    (91.000, 58.000) atom25\n    (82.000, 58.000) atom26\n]\n@+ move [\n    (39.000, 57.000) atom7\n    (30.000, 57.000) atom8\n    (54.000, 57.000) atom11\n    (45.000, 57.000) atom12\n    (66.000, 57.000) atom17\n    (57.000, 57.000) atom18\n    (78.000, 57.000) atom21\n    (69.000, 57.000) atom22\n    (90.000, 57.000) atom25\n    (81.000, 57.000) atom26\n]\n@+ store [\n    atom7\n    atom8\n    atom11\n    atom12\n    atom17\n    atom18\n    atom21\n    atom22\n    atom25\n    atom26\n]\n@+ load [\n    atom9\n    atom10\n    atom13\n    atom14\n    atom19\n    atom20\n    atom23\n    atom24\n    atom27\n    atom28\n    atom29\n    atom30\n]\n@+ move [\n    (40.000, 62.000) atom9\n    (32.000, 62.000) atom10\n    (52.000, 62.000) atom13\n    (44.000, 62.000) atom14\n    (64.000, 62.000) atom19\n    (56.000, 62.000) atom20\n    (76.000, 62.000) atom23\n    (68.000, 62.000) atom24\n    (88.000, 62.000) atom27\n    (80.000, 62.000) atom28\n    (100.000, 62.000) atom29\n    (92.000, 62.000) atom30\n]\n@+ move [\n    (37.000, 58.000) atom9\n    (34.000, 58.000) atom10\n    (52.000, 58.000) atom13\n    (49.000, 58.000) atom14\n    (64.000, 58.000) atom19\n    (61.000, 58.000) atom20\n    (76.000, 58.000) atom23\n    (73.000, 58.000) atom24\n    (88.000, 58.000) atom27\n    (85.000, 58.000) atom28\n    (97.000, 58.000) atom29\n    (94.000, 58.000) atom30\n]\n@+ move [\n    (36.000, 57.000) atom9\n    (33.000, 57.000) atom10\n    (51.000, 57.000) atom13\n    (48.000, 57.000) atom14\n    (63.000, 57.000) atom19\n    (60.000, 57.000) atom20\n    (75.000, 57.000) atom23\n    (72.000, 57.000) atom24\n    (87.000, 57.000) atom27\n    (84.000, 57.000) atom28\n    (96.000, 57.000) atom29\n    (93.000, 57.000) atom30\n]\n@+ store [\n    atom9\n    atom10\n    atom13\n    atom14\n    atom19\n    atom20\n    atom23\n    atom24\n    atom27\n    atom28\n    atom29\n    atom30\n]\n",
+  "stats": {
+    "codeGenerationTime": 234,
+    "decomposingTime": 3,
+    "layoutSynthesisTime": 11284,
+    "layoutSynthesizerStatistics": {
+      "placementTime": 10976,
+      "routingTime": 304,
+      "totalTime": 11281
+    },
+    "reuseAnalysisTime": 49,
+    "schedulingTime": 20,
+    "totalTime": 11595
+  },
+  "stderr": "",
+  "version": "3.11.0"
+}

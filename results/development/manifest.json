@@ -1,0 +1,53 @@
+{
+  "attempts": 6,
+  "cost": {
+    "coherence_ns": 100000,
+    "cz": 0.99,
+    "local": 0.999,
+    "loss_per_um": 0.0001,
+    "measure": 0.98,
+    "spectator_per_ns": 0.0002,
+    "transfer": 0.999
+  },
+  "environment": {
+    "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "packages": {
+      "atomroute": "0.1.0",
+      "mqt.core": "3.11.0",
+      "mqt.qmap": "3.11.0",
+      "networkx": "3.6.1",
+      "numpy": "2.4.6",
+      "ortools": "9.15.6755",
+      "pydantic": "2.14.4",
+      "qiskit": "2.6.3",
+      "qiskit-qasm3-import": "0.6.0",
+      "scipy": "1.17.1"
+    },
+    "platform": "Windows-10-10.0.29716-SP0",
+    "python": "3.11.16 (main, Aug 25 2026, 13:59:19) [MSC v.1944 64 bit (AMD64)]",
+    "revision": "d22c1a7eea6ba9a182c0cc6c011a1ae6e241f9dd",
+    "threads": 16,
+    "tracked_changes": false
+  },
+  "external": false,
+  "files": {
+    "objects/003080a2cf4bfa230dbf9f7e2d703f7c5db968cf6e6e5ce709dfd109a3054900.json.gz": "54af41230c00c9379207e326465fe630e2e6bfe7c64a66be25718aac2b5a386d",
+    "objects/2f1968ed5d5f85a6462b6fc0fc45aa57de9105f47031de7371e6547015f02760.json.gz": "0d4858d5488f5c662ab95dce6a7e08f8d7d7c65bd407a931606032101f01ebea",
+    "objects/48bc070d260ad2ce184d00aae9aa992db833410e557dd4e054d2a63007c35617.json.gz": "1ffbc370544211e3f0462589fb24e82dffcb78453e02824c2c270f7a9aaa5f71",
+    "objects/4fd69251aad0395c85aa8b6b07042378aee75f9ed86e9b4de8c9e3192a9a179a.json.gz": "607e3170bdf12bc0765311a38a094506d9b93bc10ead8a577da97b0d5a8c808e",
+    "objects/51a108a4af872923d7767efd91b93bff4c226bd673648b6e2d0d3a67ae7563e0.qasm": "51a108a4af872923d7767efd91b93bff4c226bd673648b6e2d0d3a67ae7563e0",
+    "objects/645dbebf48dcdec0dab5a83d0e082a6e5293641c521459332248c6b563d5aaef.qasm": "645dbebf48dcdec0dab5a83d0e082a6e5293641c521459332248c6b563d5aaef",
+    "objects/6d92639b905e0bb798cdb34716cfa0ae6814a5b5e322762804a9458b522f975d.qasm": "6d92639b905e0bb798cdb34716cfa0ae6814a5b5e322762804a9458b522f975d",
+    "objects/8ed3fa01d275f75d337ebf0545fde3fcdc8c208301c089f547fce3737855179f.json.gz": "3026c31b44a0066c99d3f540f198f35b321ebff50c8ce87a13342b27847249c5",
+    "objects/95102a65901a497006016d9004135d88c30b25b9836c14fc7cab62516349ba38.json.gz": "1234ae4cd3e0d755ea3eb585a2ed100cb90c5bda735b1671886bb8252a3f1bee",
+    "objects/adc65bac6c2cfac0cfce924434b2bf3163ec4943d7d24aaf95bbf1537530c434.json.gz": "277ece230f37f8e5d9e5fc4803cecc2fb90b9278310c80f61ddf94779e347915",
+    "objects/b9054fc54bf30c77cdf8152fa3eae0477226f28eae1d6d4de73534be8a23b8cc.json.gz": "fa2656b387cebc76d6979e3499e49a411d2c7a85c1b9c8193b6d34b79c54b66a",
+    "objects/c676f21099f9e9ca02b6934d16398db346ff8c5e818be22b82dea74d1890500b.json.gz": "48925acc79feed146d997fec0240fdc717ac0510ed470a2a8a5601f0c811d6b3",
+    "objects/e748907e68fa16b623a80f2187aef886f4c04365d43d2b1d2bb7900429d5183a.json.gz": "599fe577ba0cb4beebda00a4058d4de98990a743d4c0b88487e2b604d55200ee",
+    "rows.json": "a8299ecd5ac0b3606a7a5a193c80aae27b4f1a456201b179875b4fdfac5c9a9f"
+  },
+  "limitations": "Synthetic models. Unsigned SHA-256 inventory. External results have separate scope.",
+  "run": "development",
+  "schema_version": 1,
+  "suite": "development"
+}

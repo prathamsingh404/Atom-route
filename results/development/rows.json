@@ -1,0 +1,500 @@
+[
+  {
+    "architecture": "8ed3fa01d275f75d337ebf0545fde3fcdc8c208301c089f547fce3737855179f",
+    "budget_s": 15,
+    "circuit": "2f1968ed5d5f85a6462b6fc0fc45aa57de9105f47031de7371e6547015f02760",
+    "frontend_s": 0.03951110001071356,
+    "input": "6d92639b905e0bb798cdb34716cfa0ae6814a5b5e322762804a9458b522f975d",
+    "method": "baseline",
+    "metrics": {
+      "atom_motion_ns": [
+        10,
+        22,
+        26,
+        10
+      ],
+      "atom_moves": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "atom_um": [
+        20.0,
+        41.54065922853802,
+        51.240998703626616,
+        20.0
+      ],
+      "buffer_visits": 0,
+      "cz_stages": 3,
+      "distance_um": 132.78165793216465,
+      "factors": {
+        "coherence": 0.9968848621420578,
+        "gate": 0.9501251990798774,
+        "spectator": 1.0,
+        "survival": 0.9868096001637715,
+        "transfer": 1.0
+      },
+      "gate_count": 24,
+      "idle_atom_ns": 312,
+      "interaction_utilization": 0.13425925925925927,
+      "makespan_ns": 108,
+      "max_um": 51.240998703626616,
+      "mean_gates": 0.37037037037037035,
+      "mean_um": 33.19541448304116,
+      "movement_batches": 12,
+      "moves": 12,
+      "negative_log_score": 0.06755968035897504,
+      "peak_gates": 1,
+      "spectator_atom_ns": 0,
+      "synthetic_score": 0.9346719373947151,
+      "transfers": 0,
+      "utilization": {
+        "barrier": 0.0,
+        "cz": 0.05555555555555555,
+        "measure": 0.0,
+        "move": 0.3148148148148148,
+        "rx": 0.032407407407407406,
+        "rz": 0.032407407407407406
+      },
+      "zone_transitions": 12
+    },
+    "n": 4,
+    "name": "ghz",
+    "options": {
+      "cost": true,
+      "critical": true,
+      "grouping": true,
+      "lookahead": 2,
+      "parallel": true,
+      "placement": "interaction",
+      "reuse": true,
+      "selection": "greedy"
+    },
+    "plan_s": 0.005516800010809675,
+    "profile": "discrete",
+    "schedule": "95102a65901a497006016d9004135d88c30b25b9836c14fc7cab62516349ba38",
+    "seed": 41,
+    "semantics": "NUMERICAL",
+    "status": "VALID",
+    "study": "development",
+    "total_s": 0.06439819998922758,
+    "trial": 0,
+    "validation_s": 0.0019681999983731657
+  },
+  {
+    "architecture": "8ed3fa01d275f75d337ebf0545fde3fcdc8c208301c089f547fce3737855179f",
+    "budget_s": 15,
+    "circuit": "2f1968ed5d5f85a6462b6fc0fc45aa57de9105f47031de7371e6547015f02760",
+    "frontend_s": 0.010619900014717132,
+    "input": "6d92639b905e0bb798cdb34716cfa0ae6814a5b5e322762804a9458b522f975d",
+    "method": "heuristic",
+    "metrics": {
+      "atom_motion_ns": [
+        20,
+        20,
+        22,
+        16
+      ],
+      "atom_moves": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "atom_um": [
+        37.73592452822642,
+        40.0,
+        41.54065922853802,
+        31.240998703626616
+      ],
+      "buffer_visits": 0,
+      "cz_stages": 3,
+      "distance_um": 150.51758246039105,
+      "factors": {
+        "coherence": 0.9983413770379336,
+        "gate": 0.9501251990798774,
+        "spectator": 1.0,
+        "survival": 0.98506095325641,
+        "transfer": 1.0
+      },
+      "gate_count": 24,
+      "idle_atom_ns": 166,
+      "interaction_utilization": 0.10472972972972973,
+      "makespan_ns": 74,
+      "max_um": 41.54065922853802,
+      "mean_gates": 0.5405405405405406,
+      "mean_um": 37.62939561509776,
+      "movement_batches": 6,
+      "moves": 12,
+      "negative_log_score": 0.06787327281179767,
+      "peak_gates": 4,
+      "spectator_atom_ns": 0,
+      "synthetic_score": 0.9343788772824044,
+      "transfers": 0,
+      "utilization": {
+        "barrier": 0.0,
+        "cz": 0.08108108108108109,
+        "measure": 0.0,
+        "move": 0.527027027027027,
+        "rx": 0.0472972972972973,
+        "rz": 0.0472972972972973
+      },
+      "zone_transitions": 12
+    },
+    "n": 4,
+    "name": "ghz",
+    "options": {
+      "cost": true,
+      "critical": true,
+      "grouping": true,
+      "lookahead": 2,
+      "parallel": true,
+      "placement": "interaction",
+      "reuse": true,
+      "selection": "greedy"
+    },
+    "plan_s": 0.006670599977951497,
+    "profile": "discrete",
+    "schedule": "e748907e68fa16b623a80f2187aef886f4c04365d43d2b1d2bb7900429d5183a",
+    "seed": 41,
+    "semantics": "NUMERICAL",
+    "status": "VALID",
+    "study": "development",
+    "total_s": 0.03799539999454282,
+    "trial": 0,
+    "validation_s": 0.0022524000087287277
+  },
+  {
+    "architecture": "8ed3fa01d275f75d337ebf0545fde3fcdc8c208301c089f547fce3737855179f",
+    "budget_s": 15,
+    "circuit": "4fd69251aad0395c85aa8b6b07042378aee75f9ed86e9b4de8c9e3192a9a179a",
+    "frontend_s": 0.0029504999984055758,
+    "input": "51a108a4af872923d7767efd91b93bff4c226bd673648b6e2d0d3a67ae7563e0",
+    "method": "baseline",
+    "metrics": {
+      "atom_motion_ns": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "atom_moves": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "atom_um": [
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "buffer_visits": 0,
+      "cz_stages": 4,
+      "distance_um": 160.0,
+      "factors": {
+        "coherence": 0.9972836958483381,
+        "gate": 0.96059601,
+        "spectator": 1.0,
+        "survival": 0.9841273200552851,
+        "transfer": 1.0
+      },
+      "gate_count": 4,
+      "idle_atom_ns": 272,
+      "interaction_utilization": 0.1875,
+      "makespan_ns": 96,
+      "max_um": 40.0,
+      "mean_gates": 0.16666666666666666,
+      "mean_um": 40.0,
+      "movement_batches": 16,
+      "moves": 16,
+      "negative_log_score": 0.0589213434140058,
+      "peak_gates": 1,
+      "spectator_atom_ns": 0,
+      "synthetic_score": 0.9427809221694284,
+      "transfers": 0,
+      "utilization": {
+        "barrier": 0.0,
+        "cz": 0.08333333333333333,
+        "measure": 0.0,
+        "move": 0.4166666666666667,
+        "rx": 0.0,
+        "rz": 0.0
+      },
+      "zone_transitions": 16
+    },
+    "n": 4,
+    "name": "pairs",
+    "options": {
+      "cost": true,
+      "critical": true,
+      "grouping": true,
+      "lookahead": 2,
+      "parallel": true,
+      "placement": "interaction",
+      "reuse": true,
+      "selection": "greedy"
+    },
+    "plan_s": 0.002261499990709126,
+    "profile": "discrete",
+    "schedule": "b9054fc54bf30c77cdf8152fa3eae0477226f28eae1d6d4de73534be8a23b8cc",
+    "seed": 41,
+    "semantics": "NUMERICAL",
+    "status": "VALID",
+    "study": "development",
+    "total_s": 0.01673309999750927,
+    "trial": 0,
+    "validation_s": 0.001292700006160885
+  },
+  {
+    "architecture": "8ed3fa01d275f75d337ebf0545fde3fcdc8c208301c089f547fce3737855179f",
+    "budget_s": 15,
+    "circuit": "4fd69251aad0395c85aa8b6b07042378aee75f9ed86e9b4de8c9e3192a9a179a",
+    "frontend_s": 0.0048516999813728034,
+    "input": "51a108a4af872923d7767efd91b93bff4c226bd673648b6e2d0d3a67ae7563e0",
+    "method": "heuristic",
+    "metrics": {
+      "atom_motion_ns": [
+        10,
+        10,
+        20,
+        20
+      ],
+      "atom_moves": [
+        2,
+        2,
+        4,
+        4
+      ],
+      "atom_um": [
+        20.0,
+        20.0,
+        40.0,
+        40.0
+      ],
+      "buffer_visits": 0,
+      "cz_stages": 2,
+      "distance_um": 120.0,
+      "factors": {
+        "coherence": 0.9994001799640054,
+        "gate": 0.96059601,
+        "spectator": 1.0,
+        "survival": 0.9880717128619305,
+        "transfer": 1.0
+      },
+      "gate_count": 4,
+      "idle_atom_ns": 60,
+      "interaction_utilization": 0.47368421052631576,
+      "makespan_ns": 38,
+      "max_um": 40.0,
+      "mean_gates": 0.42105263157894735,
+      "mean_um": 30.0,
+      "movement_batches": 6,
+      "moves": 12,
+      "negative_log_score": 0.0528013434140058,
+      "peak_gates": 2,
+      "spectator_atom_ns": 0,
+      "synthetic_score": 0.9485684331326849,
+      "transfers": 0,
+      "utilization": {
+        "barrier": 0.0,
+        "cz": 0.21052631578947367,
+        "measure": 0.0,
+        "move": 0.7894736842105263,
+        "rx": 0.0,
+        "rz": 0.0
+      },
+      "zone_transitions": 12
+    },
+    "n": 4,
+    "name": "pairs",
+    "options": {
+      "cost": true,
+      "critical": true,
+      "grouping": true,
+      "lookahead": 2,
+      "parallel": true,
+      "placement": "interaction",
+      "reuse": true,
+      "selection": "greedy"
+    },
+    "plan_s": 0.005954199994448572,
+    "profile": "discrete",
+    "schedule": "c676f21099f9e9ca02b6934d16398db346ff8c5e818be22b82dea74d1890500b",
+    "seed": 41,
+    "semantics": "NUMERICAL",
+    "status": "VALID",
+    "study": "development",
+    "total_s": 0.02109080000082031,
+    "trial": 0,
+    "validation_s": 0.0012787999876309186
+  },
+  {
+    "architecture": "8ed3fa01d275f75d337ebf0545fde3fcdc8c208301c089f547fce3737855179f",
+    "budget_s": 15,
+    "circuit": "adc65bac6c2cfac0cfce924434b2bf3163ec4943d7d24aaf95bbf1537530c434",
+    "frontend_s": 0.0036361999809741974,
+    "input": "645dbebf48dcdec0dab5a83d0e082a6e5293641c521459332248c6b563d5aaef",
+    "method": "baseline",
+    "metrics": {
+      "atom_motion_ns": [
+        20,
+        44,
+        52,
+        20
+      ],
+      "atom_moves": [
+        4,
+        8,
+        8,
+        4
+      ],
+      "atom_um": [
+        40.0,
+        83.08131845707604,
+        102.48199740725323,
+        40.0
+      ],
+      "buffer_visits": 0,
+      "cz_stages": 6,
+      "distance_um": 265.5633158643293,
+      "factors": {
+        "coherence": 0.9954503810148632,
+        "gate": 0.941480149401,
+        "spectator": 1.0,
+        "survival": 0.9737931869753826,
+        "transfer": 1.0
+      },
+      "gate_count": 6,
+      "idle_atom_ns": 456,
+      "interaction_utilization": 0.18125,
+      "makespan_ns": 160,
+      "max_um": 102.48199740725323,
+      "mean_gates": 0.15,
+      "mean_um": 66.39082896608232,
+      "movement_batches": 24,
+      "moves": 24,
+      "negative_log_score": 0.09141834670744163,
+      "peak_gates": 1,
+      "spectator_atom_ns": 0,
+      "synthetic_score": 0.9126358328303611,
+      "transfers": 0,
+      "utilization": {
+        "barrier": 0.0,
+        "cz": 0.075,
+        "measure": 0.0,
+        "move": 0.425,
+        "rx": 0.0,
+        "rz": 0.0
+      },
+      "zone_transitions": 24
+    },
+    "n": 4,
+    "name": "chain",
+    "options": {
+      "cost": true,
+      "critical": true,
+      "grouping": true,
+      "lookahead": 2,
+      "parallel": true,
+      "placement": "interaction",
+      "reuse": true,
+      "selection": "greedy"
+    },
+    "plan_s": 0.0033829000021796674,
+    "profile": "discrete",
+    "schedule": "48bc070d260ad2ce184d00aae9aa992db833410e557dd4e054d2a63007c35617",
+    "seed": 41,
+    "semantics": "NUMERICAL",
+    "status": "VALID",
+    "study": "development",
+    "total_s": 0.021642399980919436,
+    "trial": 0,
+    "validation_s": 0.0018353000050410628
+  },
+  {
+    "architecture": "8ed3fa01d275f75d337ebf0545fde3fcdc8c208301c089f547fce3737855179f",
+    "budget_s": 15,
+    "circuit": "adc65bac6c2cfac0cfce924434b2bf3163ec4943d7d24aaf95bbf1537530c434",
+    "frontend_s": 0.004093099996680394,
+    "input": "645dbebf48dcdec0dab5a83d0e082a6e5293641c521459332248c6b563d5aaef",
+    "method": "heuristic",
+    "metrics": {
+      "atom_motion_ns": [
+        20,
+        10,
+        10,
+        20
+      ],
+      "atom_moves": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "atom_um": [
+        37.73592452822642,
+        20.0,
+        20.0,
+        37.73592452822642
+      ],
+      "buffer_visits": 0,
+      "cz_stages": 6,
+      "distance_um": 115.47184905645284,
+      "factors": {
+        "coherence": 0.998121766093075,
+        "gate": 0.941480149401,
+        "spectator": 1.0,
+        "survival": 0.9885192279609687,
+        "transfer": 1.0
+      },
+      "gate_count": 6,
+      "idle_atom_ns": 188,
+      "interaction_utilization": 0.28040540540540543,
+      "makespan_ns": 74,
+      "max_um": 37.73592452822642,
+      "mean_gates": 0.32432432432432434,
+      "mean_um": 28.86796226411321,
+      "movement_batches": 6,
+      "moves": 8,
+      "negative_log_score": 0.073729200026654,
+      "peak_gates": 1,
+      "spectator_atom_ns": 0,
+      "synthetic_score": 0.9289232121652673,
+      "transfers": 0,
+      "utilization": {
+        "barrier": 0.0,
+        "cz": 0.16216216216216217,
+        "measure": 0.0,
+        "move": 0.40540540540540543,
+        "rx": 0.0,
+        "rz": 0.0
+      },
+      "zone_transitions": 8
+    },
+    "n": 4,
+    "name": "chain",
+    "options": {
+      "cost": true,
+      "critical": true,
+      "grouping": true,
+      "lookahead": 2,
+      "parallel": true,
+      "placement": "interaction",
+      "reuse": true,
+      "selection": "greedy"
+    },
+    "plan_s": 0.004262700007529929,
+    "profile": "discrete",
+    "schedule": "003080a2cf4bfa230dbf9f7e2d703f7c5db968cf6e6e5ce709dfd109a3054900",
+    "seed": 41,
+    "semantics": "NUMERICAL",
+    "status": "VALID",
+    "study": "development",
+    "total_s": 0.019163699995260686,
+    "trial": 0,
+    "validation_s": 0.0015130999963730574
+  }
+]

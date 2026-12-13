@@ -2,3 +2,4 @@
 docs/MASTER_SPEC.md -text
 *.png binary
 *.whl binary
+results/** -text

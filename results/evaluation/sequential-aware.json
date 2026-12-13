@@ -1,0 +1,2276 @@
+{
+  "arch_sha256": "1f9d72ed16b964536615e6dcfe3675ac2ff435dc2dec2ca3f9cbd9b4fdb98066",
+  "circuit": "8be079df12b87734212a92505b2c15b6a02071073b91f81d3d12b7ad6c2be1d8",
+  "compile_s": 0.022905000019818544,
+  "imported": {
+    "blocks": [
+      {
+        "kind": "load",
+        "values": [
+          "atom0",
+          "atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(1.000, 58.000) atom0",
+          "(4.000, 58.000) atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom0",
+          "(40.000, 62.000) atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom0",
+          "(37.000, 67.000) atom1"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom0",
+          "atom1"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom0"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom0"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 55.000) atom0"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(36.000, 54.000) atom0"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom2"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(7.000, 58.000) atom2"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom2"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom2"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom2"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 55.000) atom1"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(39.000, 54.000) atom1"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom1"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom3"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(10.000, 58.000) atom3"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom3"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom3"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom3"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom2"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom2"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(34.000, 55.000) atom2"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(33.000, 54.000) atom2"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom2"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom4"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(13.000, 58.000) atom4"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom4"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom4"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom4"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom3"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom3"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(43.000, 55.000) atom3"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(42.000, 54.000) atom3"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom3"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom5"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(16.000, 58.000) atom5"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom5"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom5"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom5"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom4"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom4"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(31.000, 55.000) atom4"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(30.000, 54.000) atom4"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom4"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom6"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(19.000, 58.000) atom6"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom6"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom6"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom6"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom5"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom5"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(46.000, 55.000) atom5"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(45.000, 54.000) atom5"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom5"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom7"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(22.000, 58.000) atom7"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom7"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom7"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom7"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom6"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom6"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(28.000, 55.000) atom6"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(27.000, 54.000) atom6"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom6"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom8"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(25.000, 58.000) atom8"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom8"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom8"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom8"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom7"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom7"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 52.000) atom7"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(36.000, 51.000) atom7"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom7"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom9"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(28.000, 58.000) atom9"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom9"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom9"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom9"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom8"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom8"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(28.000, 58.000) atom8"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(27.000, 57.000) atom8"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom8"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom10"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(31.000, 58.000) atom10"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom10"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom10"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom10"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom9"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom9"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(31.000, 58.000) atom9"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(30.000, 57.000) atom9"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom9"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom11"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(34.000, 58.000) atom11"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom11"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom11"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom11"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom10"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom10"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(34.000, 58.000) atom10"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(33.000, 57.000) atom10"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom10"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom12"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 58.000) atom12"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom12"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom12"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom12"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom11"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom11"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 58.000) atom11"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(36.000, 57.000) atom11"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom11"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom13"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 58.000) atom13"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom13"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom13"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom13"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom12"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom12"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 58.000) atom12"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(39.000, 57.000) atom12"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom12"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom14"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(43.000, 58.000) atom14"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom14"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom14"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom14"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom13"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom13"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(43.000, 58.000) atom13"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(42.000, 57.000) atom13"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom13"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom15"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(46.000, 58.000) atom15"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom15"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom15"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom15"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom14"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom14"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(46.000, 58.000) atom14"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(45.000, 57.000) atom14"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom14"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom16"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(49.000, 58.000) atom16"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom16"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom16"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom16"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom15"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom15"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(49.000, 58.000) atom15"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(48.000, 57.000) atom15"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom15"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom17"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(52.000, 58.000) atom17"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom17"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom17"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom17"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom16"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom16"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(25.000, 58.000) atom16"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(24.000, 57.000) atom16"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom16"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom18"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(55.000, 58.000) atom18"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom18"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom18"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom18"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom17"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom17"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 52.000) atom17"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(39.000, 51.000) atom17"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom17"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom19"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(58.000, 58.000) atom19"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom19"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom19"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom19"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom18"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom18"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(34.000, 52.000) atom18"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(33.000, 51.000) atom18"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom18"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom20"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(61.000, 58.000) atom20"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom20"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom20"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom20"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom19"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom19"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(43.000, 52.000) atom19"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(42.000, 51.000) atom19"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom19"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom21"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(64.000, 58.000) atom21"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom21"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom21"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom21"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom20"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom20"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(31.000, 52.000) atom20"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(30.000, 51.000) atom20"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom20"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom22"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(67.000, 58.000) atom22"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom22"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom22"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom22"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom21"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom21"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(49.000, 55.000) atom21"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(48.000, 54.000) atom21"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom21"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom23"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(70.000, 58.000) atom23"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom23"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom23"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom23"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom22"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom22"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(25.000, 55.000) atom22"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(24.000, 54.000) atom22"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom22"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom24"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(73.000, 58.000) atom24"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom24"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom24"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom24"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom23"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom23"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(52.000, 58.000) atom23"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(51.000, 57.000) atom23"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom23"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom25"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(76.000, 58.000) atom25"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom25"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom25"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom25"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom24"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom24"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(22.000, 58.000) atom24"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(21.000, 57.000) atom24"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom24"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom26"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(79.000, 58.000) atom26"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom26"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom26"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom26"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom25"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom25"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(46.000, 52.000) atom25"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(45.000, 51.000) atom25"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom25"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(82.000, 58.000) atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom27"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom27"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom26"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom26"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(28.000, 52.000) atom26"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(27.000, 51.000) atom26"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom26"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom28"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(85.000, 58.000) atom28"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom28"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom28"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom28"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 49.000) atom27"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(36.000, 48.000) atom27"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom27"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom29"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(88.000, 58.000) atom29"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom29"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom29"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom29"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom28"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom28"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(34.000, 49.000) atom28"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(33.000, 48.000) atom28"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom28"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom30"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(91.000, 58.000) atom30"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom30"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(35.000, 67.000) atom30"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom30"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom29"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom29"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(52.000, 55.000) atom29"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(51.000, 54.000) atom29"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom29"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(94.000, 58.000) atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(40.000, 62.000) atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(37.000, 67.000) atom31"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom31"
+        ]
+      },
+      {
+        "kind": "cz",
+        "values": [
+          "zone_cz0"
+        ]
+      },
+      {
+        "kind": "load",
+        "values": [
+          "atom30",
+          "atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(32.000, 62.000) atom30",
+          "(40.000, 62.000) atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(25.000, 52.000) atom30",
+          "(49.000, 52.000) atom31"
+        ]
+      },
+      {
+        "kind": "move",
+        "values": [
+          "(24.000, 51.000) atom30",
+          "(48.000, 51.000) atom31"
+        ]
+      },
+      {
+        "kind": "store",
+        "values": [
+          "atom30",
+          "atom31"
+        ]
+      }
+    ],
+    "checks": "CZ multiset, load/store, endpoint uniqueness. No timing, continuous or beam certification.",
+    "cz_stages": 31,
+    "distance_um": 1606.8516785613115,
+    "interactions": [
+      [
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          4,
+          5
+        ]
+      ],
+      [
+        [
+          5,
+          6
+        ]
+      ],
+      [
+        [
+          6,
+          7
+        ]
+      ],
+      [
+        [
+          7,
+          8
+        ]
+      ],
+      [
+        [
+          8,
+          9
+        ]
+      ],
+      [
+        [
+          9,
+          10
+        ]
+      ],
+      [
+        [
+          10,
+          11
+        ]
+      ],
+      [
+        [
+          11,
+          12
+        ]
+      ],
+      [
+        [
+          12,
+          13
+        ]
+      ],
+      [
+        [
+          13,
+          14
+        ]
+      ],
+      [
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        [
+          15,
+          16
+        ]
+      ],
+      [
+        [
+          16,
+          17
+        ]
+      ],
+      [
+        [
+          17,
+          18
+        ]
+      ],
+      [
+        [
+          18,
+          19
+        ]
+      ],
+      [
+        [
+          19,
+          20
+        ]
+      ],
+      [
+        [
+          20,
+          21
+        ]
+      ],
+      [
+        [
+          21,
+          22
+        ]
+      ],
+      [
+        [
+          22,
+          23
+        ]
+      ],
+      [
+        [
+          23,
+          24
+        ]
+      ],
+      [
+        [
+          24,
+          25
+        ]
+      ],
+      [
+        [
+          25,
+          26
+        ]
+      ],
+      [
+        [
+          26,
+          27
+        ]
+      ],
+      [
+        [
+          27,
+          28
+        ]
+      ],
+      [
+        [
+          28,
+          29
+        ]
+      ],
+      [
+        [
+          29,
+          30
+        ]
+      ],
+      [
+        [
+          30,
+          31
+        ]
+      ]
+    ],
+    "segments": 192,
+    "status": "PARTIAL",
+    "transfers": 128
+  },
+  "mode": "aware",
+  "naviz": "atom (0.000, 57.000) atom0\natom (3.000, 57.000) atom1\natom (6.000, 57.000) atom2\natom (9.000, 57.000) atom3\natom (12.000, 57.000) atom4\natom (15.000, 57.000) atom5\natom (18.000, 57.000) atom6\natom (21.000, 57.000) atom7\natom (24.000, 57.000) atom8\natom (27.000, 57.000) atom9\natom (30.000, 57.000) atom10\natom (33.000, 57.000) atom11\natom (36.000, 57.000) atom12\natom (39.000, 57.000) atom13\natom (42.000, 57.000) atom14\natom (45.000, 57.000) atom15\natom (48.000, 57.000) atom16\natom (51.000, 57.000) atom17\natom (54.000, 57.000) atom18\natom (57.000, 57.000) atom19\natom (60.000, 57.000) atom20\natom (63.000, 57.000) atom21\natom (66.000, 57.000) atom22\natom (69.000, 57.000) atom23\natom (72.000, 57.000) atom24\natom (75.000, 57.000) atom25\natom (78.000, 57.000) atom26\natom (81.000, 57.000) atom27\natom (84.000, 57.000) atom28\natom (87.000, 57.000) atom29\natom (90.000, 57.000) atom30\natom (93.000, 57.000) atom31\n@+ load [\n    atom0\n    atom1\n]\n@+ move [\n    (1.000, 58.000) atom0\n    (4.000, 58.000) atom1\n]\n@+ move [\n    (32.000, 62.000) atom0\n    (40.000, 62.000) atom1\n]\n@+ move [\n    (35.000, 67.000) atom0\n    (37.000, 67.000) atom1\n]\n@+ store [\n    atom0\n    atom1\n]\n@+ cz zone_cz0\n@+ load atom0\n@+ move (32.000, 62.000) atom0\n@+ move (37.000, 55.000) atom0\n@+ move (36.000, 54.000) atom0\n@+ store atom0\n@+ load atom2\n@+ move (7.000, 58.000) atom2\n@+ move (32.000, 62.000) atom2\n@+ move (35.000, 67.000) atom2\n@+ store atom2\n@+ cz zone_cz0\n@+ load atom1\n@+ move (40.000, 62.000) atom1\n@+ move (40.000, 55.000) atom1\n@+ move (39.000, 54.000) atom1\n@+ store atom1\n@+ load atom3\n@+ move (10.000, 58.000) atom3\n@+ move (40.000, 62.000) atom3\n@+ move (37.000, 67.000) atom3\n@+ store atom3\n@+ cz zone_cz0\n@+ load atom2\n@+ move (32.000, 62.000) atom2\n@+ move (34.000, 55.000) atom2\n@+ move (33.000, 54.000) atom2\n@+ store atom2\n@+ load atom4\n@+ move (13.000, 58.000) atom4\n@+ move (32.000, 62.000) atom4\n@+ move (35.000, 67.000) atom4\n@+ store atom4\n@+ cz zone_cz0\n@+ load atom3\n@+ move (40.000, 62.000) atom3\n@+ move (43.000, 55.000) atom3\n@+ move (42.000, 54.000) atom3\n@+ store atom3\n@+ load atom5\n@+ move (16.000, 58.000) atom5\n@+ move (40.000, 62.000) atom5\n@+ move (37.000, 67.000) atom5\n@+ store atom5\n@+ cz zone_cz0\n@+ load atom4\n@+ move (32.000, 62.000) atom4\n@+ move (31.000, 55.000) atom4\n@+ move (30.000, 54.000) atom4\n@+ store atom4\n@+ load atom6\n@+ move (19.000, 58.000) atom6\n@+ move (32.000, 62.000) atom6\n@+ move (35.000, 67.000) atom6\n@+ store atom6\n@+ cz zone_cz0\n@+ load atom5\n@+ move (40.000, 62.000) atom5\n@+ move (46.000, 55.000) atom5\n@+ move (45.000, 54.000) atom5\n@+ store atom5\n@+ load atom7\n@+ move (22.000, 58.000) atom7\n@+ move (40.000, 62.000) atom7\n@+ move (37.000, 67.000) atom7\n@+ store atom7\n@+ cz zone_cz0\n@+ load atom6\n@+ move (32.000, 62.000) atom6\n@+ move (28.000, 55.000) atom6\n@+ move (27.000, 54.000) atom6\n@+ store atom6\n@+ load atom8\n@+ move (25.000, 58.000) atom8\n@+ move (32.000, 62.000) atom8\n@+ move (35.000, 67.000) atom8\n@+ store atom8\n@+ cz zone_cz0\n@+ load atom7\n@+ move (40.000, 62.000) atom7\n@+ move (37.000, 52.000) atom7\n@+ move (36.000, 51.000) atom7\n@+ store atom7\n@+ load atom9\n@+ move (28.000, 58.000) atom9\n@+ move (40.000, 62.000) atom9\n@+ move (37.000, 67.000) atom9\n@+ store atom9\n@+ cz zone_cz0\n@+ load atom8\n@+ move (32.000, 62.000) atom8\n@+ move (28.000, 58.000) atom8\n@+ move (27.000, 57.000) atom8\n@+ store atom8\n@+ load atom10\n@+ move (31.000, 58.000) atom10\n@+ move (32.000, 62.000) atom10\n@+ move (35.000, 67.000) atom10\n@+ store atom10\n@+ cz zone_cz0\n@+ load atom9\n@+ move (40.000, 62.000) atom9\n@+ move (31.000, 58.000) atom9\n@+ move (30.000, 57.000) atom9\n@+ store atom9\n@+ load atom11\n@+ move (34.000, 58.000) atom11\n@+ move (40.000, 62.000) atom11\n@+ move (37.000, 67.000) atom11\n@+ store atom11\n@+ cz zone_cz0\n@+ load atom10\n@+ move (32.000, 62.000) atom10\n@+ move (34.000, 58.000) atom10\n@+ move (33.000, 57.000) atom10\n@+ store atom10\n@+ load atom12\n@+ move (37.000, 58.000) atom12\n@+ move (32.000, 62.000) atom12\n@+ move (35.000, 67.000) atom12\n@+ store atom12\n@+ cz zone_cz0\n@+ load atom11\n@+ move (40.000, 62.000) atom11\n@+ move (37.000, 58.000) atom11\n@+ move (36.000, 57.000) atom11\n@+ store atom11\n@+ load atom13\n@+ move (40.000, 58.000) atom13\n@+ move (40.000, 62.000) atom13\n@+ move (37.000, 67.000) atom13\n@+ store atom13\n@+ cz zone_cz0\n@+ load atom12\n@+ move (32.000, 62.000) atom12\n@+ move (40.000, 58.000) atom12\n@+ move (39.000, 57.000) atom12\n@+ store atom12\n@+ load atom14\n@+ move (43.000, 58.000) atom14\n@+ move (32.000, 62.000) atom14\n@+ move (35.000, 67.000) atom14\n@+ store atom14\n@+ cz zone_cz0\n@+ load atom13\n@+ move (40.000, 62.000) atom13\n@+ move (43.000, 58.000) atom13\n@+ move (42.000, 57.000) atom13\n@+ store atom13\n@+ load atom15\n@+ move (46.000, 58.000) atom15\n@+ move (40.000, 62.000) atom15\n@+ move (37.000, 67.000) atom15\n@+ store atom15\n@+ cz zone_cz0\n@+ load atom14\n@+ move (32.000, 62.000) atom14\n@+ move (46.000, 58.000) atom14\n@+ move (45.000, 57.000) atom14\n@+ store atom14\n@+ load atom16\n@+ move (49.000, 58.000) atom16\n@+ move (32.000, 62.000) atom16\n@+ move (35.000, 67.000) atom16\n@+ store atom16\n@+ cz zone_cz0\n@+ load atom15\n@+ move (40.000, 62.000) atom15\n@+ move (49.000, 58.000) atom15\n@+ move (48.000, 57.000) atom15\n@+ store atom15\n@+ load atom17\n@+ move (52.000, 58.000) atom17\n@+ move (40.000, 62.000) atom17\n@+ move (37.000, 67.000) atom17\n@+ store atom17\n@+ cz zone_cz0\n@+ load atom16\n@+ move (32.000, 62.000) atom16\n@+ move (25.000, 58.000) atom16\n@+ move (24.000, 57.000) atom16\n@+ store atom16\n@+ load atom18\n@+ move (55.000, 58.000) atom18\n@+ move (32.000, 62.000) atom18\n@+ move (35.000, 67.000) atom18\n@+ store atom18\n@+ cz zone_cz0\n@+ load atom17\n@+ move (40.000, 62.000) atom17\n@+ move (40.000, 52.000) atom17\n@+ move (39.000, 51.000) atom17\n@+ store atom17\n@+ load atom19\n@+ move (58.000, 58.000) atom19\n@+ move (40.000, 62.000) atom19\n@+ move (37.000, 67.000) atom19\n@+ store atom19\n@+ cz zone_cz0\n@+ load atom18\n@+ move (32.000, 62.000) atom18\n@+ move (34.000, 52.000) atom18\n@+ move (33.000, 51.000) atom18\n@+ store atom18\n@+ load atom20\n@+ move (61.000, 58.000) atom20\n@+ move (32.000, 62.000) atom20\n@+ move (35.000, 67.000) atom20\n@+ store atom20\n@+ cz zone_cz0\n@+ load atom19\n@+ move (40.000, 62.000) atom19\n@+ move (43.000, 52.000) atom19\n@+ move (42.000, 51.000) atom19\n@+ store atom19\n@+ load atom21\n@+ move (64.000, 58.000) atom21\n@+ move (40.000, 62.000) atom21\n@+ move (37.000, 67.000) atom21\n@+ store atom21\n@+ cz zone_cz0\n@+ load atom20\n@+ move (32.000, 62.000) atom20\n@+ move (31.000, 52.000) atom20\n@+ move (30.000, 51.000) atom20\n@+ store atom20\n@+ load atom22\n@+ move (67.000, 58.000) atom22\n@+ move (32.000, 62.000) atom22\n@+ move (35.000, 67.000) atom22\n@+ store atom22\n@+ cz zone_cz0\n@+ load atom21\n@+ move (40.000, 62.000) atom21\n@+ move (49.000, 55.000) atom21\n@+ move (48.000, 54.000) atom21\n@+ store atom21\n@+ load atom23\n@+ move (70.000, 58.000) atom23\n@+ move (40.000, 62.000) atom23\n@+ move (37.000, 67.000) atom23\n@+ store atom23\n@+ cz zone_cz0\n@+ load atom22\n@+ move (32.000, 62.000) atom22\n@+ move (25.000, 55.000) atom22\n@+ move (24.000, 54.000) atom22\n@+ store atom22\n@+ load atom24\n@+ move (73.000, 58.000) atom24\n@+ move (32.000, 62.000) atom24\n@+ move (35.000, 67.000) atom24\n@+ store atom24\n@+ cz zone_cz0\n@+ load atom23\n@+ move (40.000, 62.000) atom23\n@+ move (52.000, 58.000) atom23\n@+ move (51.000, 57.000) atom23\n@+ store atom23\n@+ load atom25\n@+ move (76.000, 58.000) atom25\n@+ move (40.000, 62.000) atom25\n@+ move (37.000, 67.000) atom25\n@+ store atom25\n@+ cz zone_cz0\n@+ load atom24\n@+ move (32.000, 62.000) atom24\n@+ move (22.000, 58.000) atom24\n@+ move (21.000, 57.000) atom24\n@+ store atom24\n@+ load atom26\n@+ move (79.000, 58.000) atom26\n@+ move (32.000, 62.000) atom26\n@+ move (35.000, 67.000) atom26\n@+ store atom26\n@+ cz zone_cz0\n@+ load atom25\n@+ move (40.000, 62.000) atom25\n@+ move (46.000, 52.000) atom25\n@+ move (45.000, 51.000) atom25\n@+ store atom25\n@+ load atom27\n@+ move (82.000, 58.000) atom27\n@+ move (40.000, 62.000) atom27\n@+ move (37.000, 67.000) atom27\n@+ store atom27\n@+ cz zone_cz0\n@+ load atom26\n@+ move (32.000, 62.000) atom26\n@+ move (28.000, 52.000) atom26\n@+ move (27.000, 51.000) atom26\n@+ store atom26\n@+ load atom28\n@+ move (85.000, 58.000) atom28\n@+ move (32.000, 62.000) atom28\n@+ move (35.000, 67.000) atom28\n@+ store atom28\n@+ cz zone_cz0\n@+ load atom27\n@+ move (40.000, 62.000) atom27\n@+ move (37.000, 49.000) atom27\n@+ move (36.000, 48.000) atom27\n@+ store atom27\n@+ load atom29\n@+ move (88.000, 58.000) atom29\n@+ move (40.000, 62.000) atom29\n@+ move (37.000, 67.000) atom29\n@+ store atom29\n@+ cz zone_cz0\n@+ load atom28\n@+ move (32.000, 62.000) atom28\n@+ move (34.000, 49.000) atom28\n@+ move (33.000, 48.000) atom28\n@+ store atom28\n@+ load atom30\n@+ move (91.000, 58.000) atom30\n@+ move (32.000, 62.000) atom30\n@+ move (35.000, 67.000) atom30\n@+ store atom30\n@+ cz zone_cz0\n@+ load atom29\n@+ move (40.000, 62.000) atom29\n@+ move (52.000, 55.000) atom29\n@+ move (51.000, 54.000) atom29\n@+ store atom29\n@+ load atom31\n@+ move (94.000, 58.000) atom31\n@+ move (40.000, 62.000) atom31\n@+ move (37.000, 67.000) atom31\n@+ store atom31\n@+ cz zone_cz0\n@+ load [\n    atom30\n    atom31\n]\n@+ move [\n    (32.000, 62.000) atom30\n    (40.000, 62.000) atom31\n]\n@+ move [\n    (25.000, 52.000) atom30\n    (49.000, 52.000) atom31\n]\n@+ move [\n    (24.000, 51.000) atom30\n    (48.000, 51.000) atom31\n]\n@+ store [\n    atom30\n    atom31\n]\n",
+  "stats": {
+    "codeGenerationTime": 221,
+    "decomposingTime": 3,
+    "layoutSynthesisTime": 22022,
+    "layoutSynthesizerStatistics": {
+      "placementTime": 21905,
+      "routingTime": 104,
+      "totalTime": 22009
+    },
+    "reuseAnalysisTime": 44,
+    "schedulingTime": 19,
+    "totalTime": 22315
+  },
+  "stderr": "",
+  "version": "3.11.0"
+}
