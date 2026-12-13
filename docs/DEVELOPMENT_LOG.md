@@ -44,3 +44,7 @@ exact.py, exhaustive.py, test_exact and test_exhaustive. Initial full run 14 pas
 ## 7 · Lanes and direct portability
 
 profiles.py, hardware, validation and fixtures. Read Bloqade ArchSpec v2 and validation source paths at e139c7a. Our addressed edges are narrower than its buses and bytecode. Sixteen tests passed. Inspected eight 3 ns legs through b0 and b1, CZ at 12, finish 28. Independent lanes accept a pair that a shared lane rejects. Direct geometric motion fails on missing lane edge. Complete synthetic subset, no SDK interchange claim. Proceed to synchronous AOD.
+
+## 8 · Coupled-beam subset
+
+aod.py, compiler, hardware, validation, test_aod and regenerated hash bindings. Seventeen tests passed. Verified paired load 0, shared-row translation 2–7, unload 7, CZ 9, finish 22. Linear beam differences attain extrema at endpoints. Shared-axis, spacing/order and missing transfer mutations fail. Only occupied mobile intersections in synchronous blocks, exact alignment by construction. Complete for this restricted model. General AOD control remains outside scope. Proceed to repair.

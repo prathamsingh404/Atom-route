@@ -42,7 +42,10 @@ class Hardware(Record):
     distance: Literal["nm"]
     time: Literal["ns"]
     coordinates: Literal["cartesian"] = "cartesian"
-    model: Literal["discrete", "geometric", "lane"]
+    model: Literal["discrete", "geometric", "lane", "aod"]
+    beams: tuple[tuple[int, int], ...] = ()
+    spacing: PositiveInt = 1
+    transfer: PositiveInt = 1
     zones: dict[str, Zone]
     traps: dict[str, Trap]
     edges: tuple[Edge, ...]
@@ -75,6 +78,12 @@ class Hardware(Record):
                 or not set(t.gates or ()) <= set(self.zones[t.zone].gates)
             ):
                 raise ValueError(f"invalid trap {k}")
+        if self.model == "aod" and (
+            not self.beams
+            or len(set(self.beams)) != len(self.beams)
+            or not {"load", "unload"} <= self.capacity.keys()
+        ):
+            raise ValueError("need distinct AOD intersections and transfer resources")
         seen = set()
         for e in self.edges:
             key = e.src, e.dst

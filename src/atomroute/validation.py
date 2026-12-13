@@ -92,6 +92,10 @@ def validate(h: Hardware, c: Circuit, s: Schedule, trace: bool = False) -> Repor
     edges = {(e.src, e.dst): e for e in h.edges if e.enabled}
     try:
         _identity(h, c, s)
+        if h.model == "aod":
+            from .aod import verify_beams
+
+            verify_beams(h, s)
         for t, end, held, active, new, done, measured in sweep(h, s):
             for o in new:
                 if o.kind in ("move", "wait", "load", "unload"):
@@ -116,7 +120,8 @@ def validate(h: Hardware, c: Circuit, s: Schedule, trace: bool = False) -> Repor
                     if e.duration != o.duration:
                         raise Violation("DURATION", [o], e.duration, o.duration)
                 elif o.kind in ("load", "unload"):
-                    raise Violation("UNSUPPORTED_TRANSFER", [o])
+                    if h.model != "aod":
+                        raise Violation("UNSUPPORTED_TRANSFER", [o])
                 elif o.kind != "wait":
                     _logical(h, c, s, o, seen, done, held)
             resources = _controls(h, active, held, edges)

@@ -95,6 +95,10 @@ class Plan:
         )
 
     def finish(self, method: str, seed: int = 0, **config) -> Schedule:
+        if self.h.model == "aod":
+            from .aod import transfers
+
+            self.ops = transfers(self.h, self.ops)
         return require(
             self.h,
             self.c,
