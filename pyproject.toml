@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atomroute"
+version = "0.1.0"
+description = "Independent replay and routing for synthetic neutral-atom machines"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+ "qiskit==2.6.3", "qiskit-qasm3-import==0.6.0", "pydantic==2.14.4",
+ "networkx==3.6.1", "ortools==9.15.6755", "scipy==1.17.1"
+]
+[project.optional-dependencies]
+dev = ["pytest==9.2.0","hypothesis==6.173.2","ruff==0.17.7","matplotlib==3.11.2"]
+external = ["mqt.qmap==3.11.0"]
+[project.scripts]
+atomroute = "atomroute.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I"]
