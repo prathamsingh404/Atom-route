@@ -16,3 +16,7 @@ No physical trace yet. Inspected the planned Bell order, rotations then two
 serial moves then CZ then returns. No calibration or performance assumptions
 follow. The matrix rules out a novelty claim. Complete for setup. Proceed to
 typed ingestion. Remaining debt includes SDK trajectory semantics.
+
+## 1 · Typed ingestion
+
+Hardware, frontend, core, examples and tests implement §13–20 using Qiskit level 0. Reviewed Bell native sequence, CZ 6 joins predecessors 2 and 5, measurement 10 can otherwise overlap the final rotations. Four tests passed including QASM 3, custom gate, unsupported constructs and Operator equivalence. No physical schedule until phase 2. Independent per-instruction translation avoids hidden routing. Conservative integer travel rounds up by less than one ns. Complete for the stated static subset. Next, bind physical state to hashes.
