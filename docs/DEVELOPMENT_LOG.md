@@ -24,3 +24,7 @@ Hardware, frontend, core, examples and tests implement §13–20 using Qiskit le
 ## 2 · Physical IR and replay
 
 Implemented physical.py, replay.py and test_replay. Five tests passed. Manually inspected hand trace 0–5 ns, atom 0 in flight then at i000, atom 1 held. Simultaneous starts reserve before release, so direct swaps cannot sneak through. Negative source and duplicate occupancy failed as expected. Sweep alone makes no validity claim. Complete for discrete replay, proceed to geometry.
+
+## 3 · Independent acceptance
+
+Geometry, validation and direct fixtures. Nine tests passed. Exact minimum for the diagonal mutation is zero at 4 ns. Inspected hand replay with move resource released at 5. Checked identity and mapped operands against input, no planner imports. Endpoints are inclusive for distance, half-open for capacity. Gate coverage and active CZ exclusion are hard constraints. Complete for discrete profiles. Diagnostic reports stop at first fault to avoid cascading state errors. Proceed to serial routing.
