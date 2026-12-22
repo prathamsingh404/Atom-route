@@ -368,3 +368,7 @@ released under the [MIT license](LICENSE). Third-party fixtures retain their
 [upstream license](benchmarks/third_party/qmap/LICENSE). Cite the software with
 [CITATION.cff](CITATION.cff) and identify the exact run manifest for any
 reported measurement.
+
+## Checking the Bell schedule
+
+The Bell baseline compiled and passed independent schedule validation on the synthetic Bell architecture with four moves and a 42 ns modeled makespan. Reproduce it with the compile and validate commands above. These numbers describe a discrete schedule, not measured device latency.

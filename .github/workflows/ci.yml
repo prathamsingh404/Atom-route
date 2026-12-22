@@ -23,6 +23,9 @@ jobs:
           uv run --no-sync ruff format --check src tests scripts
           uv run --no-sync ruff check src tests scripts
           uv build --wheel
+          uv pip install --python .venv coverage==7.18.0
+          uv run --no-sync python -m coverage run --branch --source=atomroute -m pytest -q tests
+          uv run --no-sync python -m coverage report --skip-covered
       - if: matrix.group == 'unit'
         run: uv run --no-sync pytest -q tests/test_{geometry,frontend,hardware,evidence,placement,workloads,metrics}.py
       - if: matrix.group == 'integration'
